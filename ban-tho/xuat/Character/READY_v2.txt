@@ -1,0 +1,11 @@
+Nhan vat v2 (ban xuat lai, thay ban 17:22) - da nhap lai FBX va do
+SK_NuHiepSi.fbx  134.398 tam giac, 74 xuong, 1 root, toi da 4 anh huong/dinh, scale 1, cm
+13 slot: M_Head M_Body M_Eye M_ArmorUpper M_ArmorLower M_Chainmail M_ClothUpper M_Cloth M_Silver M_Glove M_LeatherBlue M_Gem M_Gold
+  MOI: M_ClothUpper (armor_dress, xanh cham xam), M_Glove (gang tay PHAI, toi)
+  DOI NOI DUNG: M_LeatherBlue gio la vong co tay TRAI (mieng_vai_tay), dung bo texture armor_upper1
+  mau / metal / rough / bo texture goc: socket.json > slot_vat_lieu ; chuyen mau vai: socket.json > vai_chuyen_mau
+  M_Gold gom manh tu nhieu bo UV: khong gan normal map chung
+AS_Idle 90 khung, AS_Walk 24 (180 cm/s), AS_Run 20 (420 cm/s), AS_Slash 32 khung (luot 1 la 24)
+AS_Slash notify luoi nhanh nhat: khung 17 = 0,5667 s (luot 1 la khung 11)
+Kiem: gan SM_KiemVong vao xuong Sword_R, transform identity. Toc: SM_HairTemp vao xuong head, identity (toc tam)
+SAP CO v3: chi doi AS_Idle va AS_Slash (tay dat tren duoi kiem). Mesh, xuong, slot giu nguyen.

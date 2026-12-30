@@ -1,0 +1,12 @@
+Phu kien nu hiep si - da nhap lai FBX vao canh trong va do tren nhan vat v2 (ban FBX 17:32)
+SM_Crown.fbx       7.818 tam giac  M_Silver M_Gem    xuong head    transform 0   (KHONG doi)
+SM_EarFeather.fbx  3.760 tam giac  M_Feather         xuong head    transform 0   (LUOT 2: dung lai)
+SM_Lotus.fbx       1.412 tam giac  M_Petal M_Stem    xuong hand_l  xem attach.json, AN mac dinh   (FBX KHONG doi)
+LUOT 2 long vu: 36 to nong moi ben, song giua noi, rang cua nho; bo hat da va moc bac (con 1 slot); goc cam vao toc
+  Mat truoc va mat sau la hai tam rieng cua mot vo kin, phap tuyen goc nao cung cung phia voi mat -> TAT two-sided cho M_Feather
+  Mau dinh RGB (sRGB): goc xanh lam nhat -> ngon trang xanh, song dam hon. Can noi VertexColor (pow 2.2) vao BaseColor;
+  hien vat lieu M_Feather trong ue_import.py pha theo UV, chua doc mau dinh. UV.v van 0 o goc, 1 o ngon.
+Luoi: khong canh ho, khong mat lat, khong mat trung, scale 1, co UV
+4 clip (lay mau moi 4 khung): vuong mien va long vu khong cat than. Hoa sen cat than trong AS_Run (dang an).
+Luu y UE: M_Silver cua vuong mien la bac SANG #B9BDC6 rough 0,25 (MI_Acc_Silver).
+Loi long vu den khi nhin tu sau: chua thu lai trong UE. Anh va so do: kit/reports/MOCK/accessories/ (01, 06)

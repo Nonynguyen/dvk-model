@@ -1,0 +1,13 @@
+Toc nu hiep si (A13), BAN 2 CO BIM TET quanh dau (ban 1 khong bim: v1_khong_bim/ va Knight_Hair_v1_khong_bim.blend) - dang toc hien tai, texture bo "hair new" ban xam bac. Da nhap lai FBX trong Blender va do; CHUA thu trong UE.
+SM_Hair.fbx       22.214 tam giac  LOD0   xuong head, SnapToTarget, transform 0 (thay SM_HairTemp)
+SM_Hair_LOD1.fbx  13.302 (60%)     SM_Hair_LOD2.fbx  6.556 (30%)    1 slot M_Hair, UVMap + UV1 (khong chong), mau dinh Col
+Vat lieu M_Hair: Masked, two-sided, nguong 0,33. models/nhan-vat/textures/Hair:
+  T_Hair_BC (sRGB, alpha = Opacity Mask)  T_Hair_N (DirectX, khong dao G)  T_Hair_ORM (tuyen tinh)  T_Hair_Mask (tuyen tinh: R depth, G id, B chan->ngon)
+  Mau dinh (gia tri TUYEN TINH, khong pow 2.2): R = AO bake, G = ngau nhien theo card, B = chan->ngon.
+  Anh kiem chung dung BaseColor = BC * (0,45 + 0,55*R) * (0,84 + 0,36*G). Bo qua mau dinh thi toc phang va sang hon anh.
+  Phap tuyen dinh da truyen tu khoi min: import normals = Import Normals (khong recompute); tangent MikkTSpace.
+Track rig: models/nhan-vat/blender/Knight_Hair.blend > hair_mesh (toa do the gioi goc nhu Knight_v003; cong scene['shift'] de vao khung rig).
+  Nhom hair_lock_l, hair_lock_r, hair_bun: 0 o goc -> 1 o ngon, phan con lai cua dinh thuoc head. Vi tri xuong: hair_bones.json (*_khung_rig).
+Bim: ba lon ong luoi, cung slot M_Hair va cung texture; trong so theo head, doan nhap bui tron hair_bun toi da 0,16. hair_bones.json khong doi.
+Phu kien: SM_Crown va SM_EarFeather deu GIU transform 0 (bo de xuat +0,3 cua ban 1: cuong long vu nay cam vao bim).
+Dung lai: a13_textures.py -> a13_build.py (goi a13_braid.py) -> a13_shots.py / a13_check.py. So do: kit/reports/A13/01/kiem_so.json

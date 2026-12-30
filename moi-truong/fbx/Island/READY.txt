@@ -1,0 +1,63 @@
+TRACK DAO VA RUNG (A16, A18) - ban giao cho UE, 2026-12-23. CHUA THU TRONG UE.
+Giu ten asset va pivot cua mock nen thay thang duoc. Asset MOI can nhap them: SM_Outcrop_A, SM_Outcrop_B, SM_Fern_A, SM_Bush_A, SM_TreeBG_A, SM_TreeBG_B, SM_TreeBG_C (rung nen; ban 20:21 sua vien tan, da nhap ban 20:06 thi nhap lai 6 tep SM_TreeBG*, placements khong doi).
+
+1. TEP
+   models/moi-truong/fbx/Island/*.fbx                50 tep: 9 manh dia hinh, 5 mau da, 10 mau thuc vat LOD0 + LOD1 + LOD2, 3 mau rung nen LOD0 + LOD1
+   models/moi-truong/textures/Island/*.png           10 bo, moi bo _BC, _N, _ORM (2048; rieng T_LeavesBG 1024)
+   models/moi-truong/bo-tri/placements_island.json          1517 vat (515 cay, 638 cay va bui nen nhom forest_bg, 46 re, 236 da, 82 mom da). Xoa actor dao cu truoc khi dat.
+   models/moi-truong/bo-tri/placements_grass.json           25.938 cum; quanh 90 hinh trong grass_clear.json va trong vong P14 la co ngan 15-25 cm (nhom short), mep cao dan trong 90 cm
+   models/moi-truong/bo-tri/heightfield.json                luoi 2 m, cung dang mock, lay mau tu luoi SM_IslandTerrain da xuat
+   models/moi-truong/bo-tri/heightfield_50cm.npz            ban min 0,5 m (z_cm, origin_cm, step_cm), dung khi can sai so duoi 4 cm
+
+2. VUNG CAO DO DOI SO VOI MOCK (cm)
+   go da quanh thanh, r 48-66 m (tru cong va vong P14)   -52 .. +213
+   dong co r > 66 m                                      -15 .. +14
+   bo da (cach mep nuoc -9 .. +12 m)                     -25 .. +87
+   nen thanh r < 48 m, 5 m hai ben duong, rung trong, vong P14: khong doi (tren duong lech toi da 0,4 cm)
+   Duoi cac go cua thanh (SM_RubbleMound, SM_MossMound) go tu nhien da bo, dat ve cao do mock.
+
+3. SM -> SLOT -> TEXTURE
+   SM_IslandTerrain_00..08                M_Ground (1 slot)      T_GroundForest, T_GroundGrass, T_GroundShore, T_Rock, T_Moss, T_Mud
+   SM_Rock_A/B/C, SM_Outcrop_A/B          M_Stone                T_Rock + T_Moss
+   SM_Root_A/B                            M_Bark                 T_Bark + T_Moss
+   SM_Tree_A/B/C                          M_Bark, M_Leaf         T_Bark + T_Moss ; T_Leaves
+   SM_TreeBG_A/B ; SM_TreeBG_C            M_Bark, M_LeafBG ; M_LeafBG   T_Bark + T_Moss ; T_LeavesBG (M_LeafBG = ban sao M_Leaf, chi doi texture)
+   SM_Grass_A/B/C, SM_Fern_A, SM_Bush_A   M_Grass                T_Grass
+   BC: sRGB. N: Normalmap kieu DirectX, KHONG lat G. ORM: Masks, tat sRGB, R=AO G=Roughness B=Metallic (0).
+   BC.A cua T_Bark, T_Moss, T_Rock, T_Mud, T_Ground* = DO CAO de tron lop, khong phai do trong. BC.A cua T_Leaves, T_LeavesBG, T_Grass = do trong.
+   Dia hinh truoc co nhieu slot, nay 1 slot: buoc gan mat na theo slot (ue_terrainmask.py) khong con dung cho ban nay.
+
+4. NHAP FBX
+   Normal Import Method = Import Normals, tangent MikkTSpace. Vertex Color = REPLACE (bat buoc). Mau dinh la TUYEN TINH, doc thang 0..1.
+   Nanite: BAT cho dia hinh, da, mom da. Cay: than co the Nanite, la la the alpha nen nen dung LOD thuong. TAT Nanite cho co, duong xi, bui.
+   LOD: nhap <ten>.fbx, roi <ten>_LOD1.fbx, <ten>_LOD2.fbx thanh LOD 1, 2 cua cung Static Mesh (import_lod).
+   Va cham: UCX nam trong tep LOD0 cua cay, da, mom da; tat Auto Generate Collision. UCX cua mock giu nguyen, cay co them 1 khoi om chan than va 18-24 khoi cho re lien than (script a18_goc_ucx.py).
+   Dia hinh khong co UCX: Collision Complexity = Use Complex As Simple. Re: SM_Root_A 13 khoi, SM_Root_B 9 khoi UCX; chi bat o vat co collide=true (nho >=20 cm va mep <=5 m tu tim duong, script a18_re_ucx.py). Co, bui: khong va cham.
+   UV0 dia hinh = met / 4 (1 UV = 4 m, ~512 px/m). UV1.x = vung nuoc, UV1.y = bien thien rong.
+
+5. MAU DINH
+   Dia hinh:            R = dong co   G = bun duong mon   B = cat, da bo   A = da goc   (tat ca bang 0 = rung la muc)
+   Da, than, re:        R = reu       G = hoc, ban        B = bien thien   A = 0; rieng vo cay A = gio: than <= 0.15, canh 0.04..0.34
+   La, co, duong xi:    G = toi o goc                     B = bien thien   A = GIO (0 o goc, 1 o ngon)
+
+6. CONG THUC (ss = SmoothStep; h = BC.A cua lop; ban Blender: models/moi-truong/script/a16_lib.py)
+   M_Ground: UV lop = UV0 * he so: Forest 1.5, Grass 1.25, Shore 1.1, Rock 0.8, Moss 1.6, Mud 1.0
+     Lop chong lan luot: Forest -> Grass (R) -> Shore (B) -> Rock (A) -> Moss (A * UV1.y * 0.74) -> Mud (G)
+     moi lop, w = trong so:  f = ss(0.30, 0.70, w + (h_lop - h_nen) * 1.6 * min(w, 1-w));  BC, N, Rough, AO, h = lerp(nen, lop, f)
+     Nuoc: q = UV1.x*1.35 - h*0.75;  vung = ss(0.22, 0.40, q);  am = ss(-0.35, 0.30, q)
+       BC *= (0.72 + 0.56*UV1.y) * (0.35 + 0.65*AO) * (1 - 0.38*am - 0.22*vung)
+       Rough = lerp(Rough * (1 - 0.45*am), 0.05, vung);   Normal = lerp(N, (0,0,1), vung)
+   M_Bark, M_Stone: w = ss(0.30, 0.70, R + (h_moss - h_nen)*0.45), UV reu = UV0*1.6 (vo) hoac *1.7 (da)
+       BC = lerp(nen, T_Moss, w) * (1 - 0.65*G) * (0.75 + 0.5*B) * (0.4 + 0.6*AO)
+   M_Leaf, M_Grass: Masked, nguong 0.33, Two Sided Foliage; BC * (1 - 0.6*G) * (0.7 + 0.6*B); Specular 0.08; Subsurface = BC * 0.35
+       Bat "Preserve coverage" (Alpha Coverage Thresholds, kenh A = 0.33) cho T_Leaves_BC, T_Grass_BC de la xa khong mong dan.
+   Gio (WPO), cung huong voi vu khi A19, thoi ve +Y the gioi:
+       WPO = A * [ (0,1,0) * D * (0.6 + 0.4*sin(t*2.1 + x*0.05)) + (0,0,1) * 0.25*D * sin(t*3.3 + y*0.09) ],  D = 8 cm cho co, 5 cm cho la. M_Bark dung CUNG WPO va CUNG D voi M_Leaf de canh khong tach la
+
+7. LOD VA CULL DE XUAT (chua do FPS)
+   Cay, re: LOD1 tu 28 m, LOD2 tu 70 m, khong cull.   SM_TreeBG: chi co LOD1, tu 110 m, khong cull.   Co, bui, duong xi: LOD1 tu 18 m, LOD2 tu 45 m, cull 90-110 m.
+   Dung HISM / Instanced Foliage cho co. Tat bong do co ngoai ~25 m.
+
+8. CHAY LAI
+   models/moi-truong/script: a16_tex.py, a18_atlas.py (python co numpy, opencv) -> a18_trees.py -> a16_island.py -- --hf50 -> a16_bgforest.py (rung nen, KHONG dung dia hinh; bat buoc sau a16_island.py) -> a16_check.py -> a16_sight.py -> a16_render.py -- <thu muc>
+   Vu khi rai lai: chi can  python models/moi-truong/script/a16_grassclear.py  (can numpy; doc a16_grass_base.json, a16_path.json, heightfield_50cm.npz, placements_island.json, grass_clear.json, ghi placements_grass.json). Khong dung lai dia hinh.

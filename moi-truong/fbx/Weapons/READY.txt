@@ -1,0 +1,45 @@
+A19 BAI VU KHI - ban giao cho UE, LUOT 2, 2026-12-23 (chua thu trong UE)
+
+LUOT 3 (00:20, 24-12-2026): 63 vu khi + 7 coc; doi cum lai gan mep duong, them cum P12, kiem ngoai tien canh ti le 1.15-1.28; placements, grass_clear va co da dung lai; luoi va texture khong doi. So dem o kit/reports/A19/03/dem.
+
+grass_clear.json: DA CHOT (20:15, 90 hinh). Track co chay duoc ngay. placements_weapons.json: DA CHOT (20:15), khop dia hinh 19:52, dao 20:06, thanh 19:35.
+LUOT 2 thay luot 1: nhap lai 15 FBX, 3 texture va placements. ORM luot 1 HONG kenh AO (= 0 o moi mau tru coc go), KHONG dung.
+
+1. SM -> VAT LIEU -> TEXTURE (ca 5 mau dung chung 1 vat lieu, 1 slot ten FieldWeapons, 1 bo UV)
+   SM_FieldSword_A   kiem dai, dui tron, chuoi quan da           pivot = mat dat, 22 cm luoi nam duoi pivot
+   SM_FieldSword_B   kiem gay chuoi, chan tay cut, luoi me       pivot = mat dat, 16 cm duoi pivot
+   SM_FieldSpear_A   giao can go, co rach 112 cm                   pivot = mat dat, 20 cm duoi pivot
+   SM_FieldSpear_B   giao gay, dau guc sat than                  pivot = mat dat, 20 cm duoi pivot
+   SM_FieldStake_A   coc go gay (mau moi, mock khong co)         pivot = mat dat, 35 cm duoi pivot
+   Moi mau co 3 file: <ten>.fbx = LOD0, <ten>_LOD1.fbx, <ten>_LOD2.fbx (nhap lam LOD 1, 2 cua cung Static Mesh).
+   models/moi-truong/textures/Weapons/T_FieldWeapons_BC.png   sRGB bat
+   models/moi-truong/textures/Weapons/T_FieldWeapons_N.png    Normalmap, kieu DirectX (khong bat Flip Green), sRGB tat
+   models/moi-truong/textures/Weapons/T_FieldWeapons_ORM.png  Masks, sRGB tat: R = AO, G = Roughness, B = Metallic
+
+2. NHAP FBX
+   Don vi cm, ti le 1. Normal Import Method = Import Normals, tangent MikkTSpace. Vertex Color = Replace (bat buoc, gio nam o day).
+   Khong co UCX: do trang tri, placements ghi collide = false. Khong can Lightmap UV rieng (dung Lumen).
+
+3. MAU DINH (Col)        R = reu / am o chan   G = bui ban   B = bien thien theo bo phan   A = GIO (0 o cho buoc, ~1 o dau vai; day da <= 0.35)
+
+4. CONG THUC TRON GOI Y
+   BaseColor = BC * lerp(1, 0.90..1.08, B)          (them PerInstanceRandom +-6% cho do lap)
+   Roughness = ORM.g ; Metallic = ORM.b ; AO = ORM.r ; Normal = N
+   Reu tuy chon: lerp(BaseColor, mau reu A02/A20, R * 0.5), dong thoi Metallic *= 1 - R * 0.5
+   WPO = A * [ huong gio (0,1,0) * 6 cm * sin(t*2.1 + x*0.05) + (0,0,1) * 4 cm * sin(t*3.3 + x*0.09 + PerInstanceRandom*6.28) ]
+   Huong gio lay theo WORLD. Dai vai bay theo +X cuc bo; placements da xoay yaw 72..108 do nen vai bay ve +Y (dong).
+   Vai la HAI LOP mat nguoc nhau cach 0.2 cm: KHONG bat Two Sided. Hai lop co cung A nen WPO khong tach lop.
+
+5. RAI: models/moi-truong/bo-tri/placements_weapons.json
+   Cung dang voi ban mock (asset, x, y, z, yaw, pitch, roll, scale; cm va do, truc UE). z da gom do ha them, KHONG cong z_offset.
+   Truong them de tra cuu: ground_z, bury_cm, grass_clear_cm.
+   Sinh tu heightfield_50cm.npz, placements_island.json, placements_castle.json, a16_grass_base.json (co goc). Cac file do doi thi chay lai, theo thu tu:
+     python models/moi-truong/script/a19_place.py [--height50 f] [--obstacles f] [--castle f] [--grass f] [--out f] [--seed 1914]
+     blender -b --factory-startup --python-exit-code 1 -P models/moi-truong/script/a19_snap.py      (bam z theo LUOI SM_IslandTerrain)
+     blender -b --factory-startup --python-exit-code 1 -P models/moi-truong/script/a19_check.py -- <thu muc anh> count,map
+     blender -b --factory-startup --python-exit-code 1 -P models/moi-truong/script/a19_render.py -- <thu muc anh> canh_P10
+
+6. CO CHE VU KHI: models/moi-truong/fbx/Weapons/grass_clear.json
+   Cac hinh con nhong (doan a-b, ban kinh r, cm): trong do nen bo hoac thu thap co cao qua max_h. Track A19 KHONG tu sua co.
+
+7. DUNG LAI: a19_build.py -> a19_texture.py -> a19_place.py -> a19_snap.py -> a19_check.py -> a19_render.py (models/moi-truong/script). Hinh va texture deu sinh bang ma, khong tai nguon ngoai.

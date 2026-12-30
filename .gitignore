@@ -1,0 +1,11 @@
+# Ban nhap
+tmp/
+__pycache__/
+*.pyc
+*.blend[0-9]
+*_autosave_*
+*.log
+Thumbs.db
+# Painter: anh kenh va anh xuat thu, sinh lai duoc
+chung/painter/kenh/
+chung/painter/xuat_thu*/

@@ -1,0 +1,199 @@
+{
+ "don_vi": "cm, do (rotation = pitch, yaw, roll), theo truc cuc bo cua xuong trong UE (Blender lat dau Y)",
+ "color": "sRGB hex",
+ "truc_xuong_head_trong_UE": {
+  "+X": "ben trai nhan vat",
+  "-Y": "len dinh dau",
+  "+Z": "ra truoc mat"
+ },
+ "items": [
+  {
+   "mesh": "SM_Crown",
+   "file": "SM_Crown.fbx",
+   "bone": "head",
+   "attach_rule": "SnapToTarget (location, rotation), scale 1",
+   "transform": {
+    "location_cm": [
+     0,
+     0,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   },
+   "default_visible": true,
+   "collision": false,
+   "tris": 7818,
+   "slots": {
+    "M_Silver": {
+     "color": "#B9BDC6",
+     "metallic": 1,
+     "roughness": 0.25,
+     "ghi_chu": "bac SANG cua vuong mien. Trung ten slot voi M_Silver cua SK_NuHiepSi (day xich, bac toi #6E7078, rough 0,35): can MI rieng, vi du MI_Crown_Silver, nhu cach MI_Sword_Silver dang lam cho SM_KiemVong"
+    },
+    "M_Gem": {
+     "color": "#0E5C8F",
+     "metallic": 0,
+     "roughness": 0.08,
+     "ghi_chu": "xanh duong trong; neu muon da sang hon thi tang emissive nhe, khong can translucent"
+    }
+   },
+   "luu_y": "Kieu bang-do ho sau gay nhu tuong (205958, 210509), khong phai vong kin. Luoi da xoay san theo truc xuong head, xem rieng se thay nam nghieng.",
+   "khi_doi_toc": {
+    "diem_giu_p_cm": [
+     0,
+     -17.5,
+     -1.0
+    ],
+    "cong_thuc": "location_cm = p*(1 - s) + d, tinh rieng tung truc; s = scale, d = do dich mong muon. p la tam vanh, nho vay scale khong lam vanh chay len xuong.",
+    "scale": "X = rong trai-phai, Z = truoc-sau, Y = cao cua cac nhanh. Toc day them t cm moi ben: s_X = s_Z = 1 + t/10,5. Vi du toc day them 0,5 cm: scale (1.048, 1, 1.048), location (0, 0, 0.048).",
+    "dich": "nang vanh h cm: Y = -h. Dua ra truoc f cm: Z = +f. Nghieng truoc/sau: xoay quanh X, roi bu vi tri de tam p dung yen.",
+    "kiem": "mat trong cua vanh nen cach mat toc 0-5 mm; neu can sua sau hon thi doi bang _R (ban kinh theo azimut, mm) va _Z (cao do vanh, mm) trong mock_accessories_01_build.py roi chay lai."
+   }
+  },
+  {
+   "mesh": "SM_EarFeather",
+   "file": "SM_EarFeather.fbx",
+   "bone": "head",
+   "attach_rule": "SnapToTarget (location, rotation), scale 1",
+   "transform": {
+    "location_cm": [
+     0,
+     0,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   },
+   "default_visible": true,
+   "collision": false,
+   "tris": 3760,
+   "slots": {
+    "M_Feather": {
+     "color": "#C6D2EC",
+     "metallic": 0,
+     "roughness": 0.55,
+     "ghi_chu": "MAU DINH RGB (gia tri sRGB, tu pow 2.2 roi noi vao BaseColor): goc xanh lam nhat, ngon trang xanh, song dam hon, ranh to toi hon ~20%. Khong dung mau dinh thi pha theo UV.v nhu cu (0 o goc, 1 o ngon) van dung. TAT two-sided: moi long la vo kin co mat truoc va mat sau rieng, phap tuyen dung phia. Nen them subsurface/two-sided foliage nhe neu nguoc sang con toi"
+    }
+   },
+   "luu_y": "Ben phai nhan vat (-X). Goc chum long o phia tren truoc chop tai nhu anh 205921/205939, ngon toa len va ra sau.",
+   "goc_long_vu_trong_truc_xuong_cm": [
+    -10.35,
+    -12.15,
+    4.4
+   ],
+   "khi_doi_toc": "Toc ben phai day them t cm: location_cm X = -t. Khong can scale. Goc 4 long cam vao toc khoang vai mm; khong co hat da va moc bac (cac hat thuoc vuong mien)."
+  },
+  {
+   "mesh": "SM_Lotus",
+   "file": "SM_Lotus.fbx",
+   "bone": "hand_l",
+   "attach_rule": "SnapToTarget (location, rotation), scale 1",
+   "transform": {
+    "location_cm": [
+     5.667,
+     -12.209,
+     3.625
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   },
+   "default_visible": false,
+   "collision": false,
+   "tris": 1412,
+   "slots": {
+    "M_Petal": {
+     "color": "#9CCBEC",
+     "metallic": 0,
+     "roughness": 0.45,
+     "ghi_chu": "UV.v = 0 o long hoa, 1 o ngon canh: co the pha #DCEEF8 (long) sang #6FB2E0 (ngon)"
+    },
+    "M_Stem": {
+     "color": "#5E6B32",
+     "metallic": 0,
+     "roughness": 0.5,
+     "ghi_chu": "cuong va nhuy"
+    }
+   },
+   "luu_y": "Goc toa do = diem ngon tay kep cuong. Huong cuong da xoay san theo hand_l o khung 0 cua AS_Idle. An mac dinh: tay trai chua co tu the cam hoa trong 4 clip, cac ngon chua kep vao cuong. Khi co clip cam hoa, chinh lai transform."
+  }
+ ],
+ "rest_kiem": {
+  "head": [
+   [
+    1.0,
+    -0.0,
+    0.0,
+    -0.0
+   ],
+   [
+    0.0,
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0,
+    1.765
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "hand_l": [
+   [
+    -0.4786,
+    0.8281,
+    -0.2918,
+    0.615
+   ],
+   [
+    0.0,
+    -0.3323,
+    -0.9432,
+    -0.055
+   ],
+   [
+    -0.878,
+    -0.4514,
+    0.159,
+    1.272
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ]
+ }
+}

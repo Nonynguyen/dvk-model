@@ -1,0 +1,9 @@
+SM_KiemVong - ban hoan thien A07 (do sau khi nhap lai FBX vao canh trong; cm; truc cuc bo Blender)
+Goc (0,0,0) = diem nam, mui +Z, canh chem +-X. Giong v2: gan Sword_R transform 0.
+z_min = -28.600000381469727  z_max = 127.4000015258789  be ngang chan tay = 28.3  day lon nhat (Y) = 5.76
+goc luoi z = +14.4 ; duong kinh vong bao can quanh diem nam = 3.569999933242798 (v2: 3.57)
+Tam giac: LOD0 6846 / LOD1 1772 / LOD2 434  (3 file FBX rieng, cung UV0, cung texture)
+Slot vat lieu: Sword (1 slot)
+Texture 2048: models/kiem/textures/Sword/T_Sword_BC (sRGB), T_Sword_N (DirectX, khong can Flip Green), T_Sword_ORM (tat sRGB; R=AO, G=Roughness, B=Metallic)
+UE: import normals (Import Normals), MikkTSpace; khong can Two Sided.
+Da kiem trong Blender 5.2. CHUA thu trong UE.

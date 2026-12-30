@@ -1,0 +1,92 @@
+{
+ "SK_Hair": {
+  "xuong": 142,
+  "cung_ten_cha_voi_SK_NuHiepSi": true,
+  "lech_tu_the_nghi_max_cm": 0.0,
+  "ty_le": 1.0,
+  "dinh": 16198,
+  "tris": 22214,
+  "thu_tu_mat_giu": true,
+  "lech_dinh_max_cm": 0.0,
+  "lech_voi_SM_Hair_gan_head_cm": 5.1975250244140625e-05,
+  "lech_UV_max": {
+   "UVMap": 0.0,
+   "UV1": 0.0
+  },
+  "lech_phap_tuyen_max": 0.00022833895330750842,
+  "lech_phap_tuyen_SM_Hair_max": 0.0004090745660672208,
+  "lech_mau_dinh_voi_SM_Hair_max": 0.0,
+  "slot": [
+   "M_Hair"
+  ],
+  "lech_trong_so_max": 0.0,
+  "max_anh_huong": 2,
+  "dinh_theo_xuong": {
+   "hair_lock_l": 193,
+   "hair_lock_r": 160,
+   "neck": 979,
+   "head": 16195
+  },
+  "tong_nho_nhat": 0.99991
+ },
+ "SK_Hair_LOD1": {
+  "xuong": 142,
+  "cung_ten_cha_voi_SK_NuHiepSi": true,
+  "lech_tu_the_nghi_max_cm": 0.0,
+  "ty_le": 1.0,
+  "dinh": 10611,
+  "tris": 13302,
+  "thu_tu_mat_giu": true,
+  "lech_dinh_max_cm": 0.0,
+  "lech_voi_SM_Hair_gan_head_cm": 5.1975250244140625e-05,
+  "lech_UV_max": {
+   "UVMap": 0.0,
+   "UV1": 0.0
+  },
+  "lech_phap_tuyen_max": 9.569477455696996e-05,
+  "lech_phap_tuyen_SM_Hair_max": 0.00017493161885994563,
+  "lech_mau_dinh_voi_SM_Hair_max": 0.0,
+  "slot": [
+   "M_Hair"
+  ],
+  "lech_trong_so_max": 0.0,
+  "max_anh_huong": 2,
+  "dinh_theo_xuong": {
+   "hair_lock_l": 154,
+   "hair_lock_r": 120,
+   "neck": 643,
+   "head": 10608
+  },
+  "tong_nho_nhat": 0.99991
+ },
+ "SK_Hair_LOD2": {
+  "xuong": 142,
+  "cung_ten_cha_voi_SK_NuHiepSi": true,
+  "lech_tu_the_nghi_max_cm": 0.0,
+  "ty_le": 1.0,
+  "dinh": 5501,
+  "tris": 6556,
+  "thu_tu_mat_giu": true,
+  "lech_dinh_max_cm": 0.0,
+  "lech_voi_SM_Hair_gan_head_cm": 5.1975250244140625e-05,
+  "lech_UV_max": {
+   "UVMap": 0.0,
+   "UV1": 0.0
+  },
+  "lech_phap_tuyen_max": 0.00010351523080852689,
+  "lech_phap_tuyen_SM_Hair_max": 0.00015906142797405144,
+  "lech_mau_dinh_voi_SM_Hair_max": 0.0,
+  "slot": [
+   "M_Hair"
+  ],
+  "lech_trong_so_max": 0.0,
+  "max_anh_huong": 2,
+  "dinh_theo_xuong": {
+   "hair_lock_l": 87,
+   "hair_lock_r": 75,
+   "neck": 249,
+   "head": 5500
+  },
+  "tong_nho_nhat": 0.99991
+ }
+}

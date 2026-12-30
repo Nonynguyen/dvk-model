@@ -1,0 +1,125 @@
+{
+ "don_vi": "m, truc Blender",
+ "khung": "goc/giua/ngon = toa do the gioi goc (Knight_v003.blend, hair test.blend). *_khung_rig = da cong shift, khop xuong SK_NuHiepSi (head o 0,0,1.765)",
+ "shift": [
+  -5e-05,
+  0.3062,
+  -0.00272
+ ],
+ "trong_so": {
+  "hair_lock_*": "0 o z=1.800, 1 o ngon z=1.652; phan con lai cua dinh thuoc head",
+  "hair_bun": "0 o y=-0.232 (mat sau dau), 1 o y=-0.180; phan con lai thuoc head"
+ },
+ "xuong": {
+  "hair_lock_l": {
+   "cha": "head",
+   "goc": [
+    0.07983,
+    -0.35642,
+    1.799
+   ],
+   "giua": [
+    0.07769,
+    -0.35406,
+    1.72871
+   ],
+   "ngon": [
+    0.07826,
+    -0.38185,
+    1.65605
+   ],
+   "card": [
+    "NurbsPath.049",
+    "NurbsPath.055",
+    "NurbsPath.076",
+    "NurbsPath.040"
+   ],
+   "goc_khung_rig": [
+    0.07978,
+    -0.05022,
+    1.79628
+   ],
+   "giua_khung_rig": [
+    0.07764,
+    -0.04786,
+    1.72599
+   ],
+   "ngon_khung_rig": [
+    0.07821,
+    -0.07565,
+    1.65333
+   ]
+  },
+  "hair_lock_r": {
+   "cha": "head",
+   "goc": [
+    -0.08112,
+    -0.36163,
+    1.79941
+   ],
+   "giua": [
+    -0.08315,
+    -0.35442,
+    1.72522
+   ],
+   "ngon": [
+    -0.09476,
+    -0.38617,
+    1.66134
+   ],
+   "card": [
+    "NurbsPath.076_R",
+    "NurbsPath.102",
+    "NurbsPath.105"
+   ],
+   "goc_khung_rig": [
+    -0.08117,
+    -0.05543,
+    1.79669
+   ],
+   "giua_khung_rig": [
+    -0.0832,
+    -0.04822,
+    1.7225
+   ],
+   "ngon_khung_rig": [
+    -0.09481,
+    -0.07997,
+    1.65862
+   ]
+  },
+  "hair_bun": {
+   "cha": "head",
+   "goc": [
+    0.0,
+    -0.232,
+    1.832
+   ],
+   "giua": [
+    0.0,
+    -0.206,
+    1.829
+   ],
+   "ngon": [
+    0.0,
+    -0.17861,
+    1.827
+   ],
+   "goc_khung_rig": [
+    -5e-05,
+    0.0742,
+    1.82928
+   ],
+   "giua_khung_rig": [
+    -5e-05,
+    0.1002,
+    1.82628
+   ],
+   "ngon_khung_rig": [
+    -5e-05,
+    0.12759,
+    1.82428
+   ]
+  }
+ }
+}

@@ -1,0 +1,52 @@
+TRACK THANH (A17, phan da xay cua A20) - ban giai doan 2, LUOT 2, 2026-12-23
+Cung ten SM, pivot, huong nhu ban mock. Bo tri: models/moi-truong/bo-tri/placements_castle.json (276 vat). Group moi: rubble_west, rubble, rubble_east, mound_east, court_bits, ivy.
+LUOT 2 THAY LUOT 1: nhap lai TOAN BO 17 FBX va dat lai TOAN BO placements (xoa actor thanh cu truoc khi dat).
+
+DOI SO VOI MOCK, CAN THU LAI VA CHAM TRONG UE:
+  1. Thap trai SM_TowerBroken doi tu ue_y -2950 sang -2350 (x, z, yaw giu nguyen), UCX di theo.
+     Doan tuong tay nam: SM_WallBroken (y -1350, z 1500) sang y -1750; them 1 SM_Wall o y -1750, z 1500; SM_WallBroken thap (y -2150) sang y -2900, z 1030.
+  2. UCX MOI cho SM_Rubble, SM_RubbleB (8 khoi), SM_RubbleMound, SM_MossMound (12 khoi): om sat mep da nhin thay. Khong dung UCX mock cho cac mau nay.
+  3. Da chan san lui ve bac: hang truoc +147 cm, hang sau +60 cm. Mep UCX khong lan san P18 so voi mock.
+  4. 6 SM_Rock o chan thap phai lun them 60 den 109 cm (x, y, yaw giu nguyen).
+  UCX cua SM_Gate, tuong, TowerIntact, TowerBroken, Steps, Rock, Boulder: y nguyen mock.
+
+ASSET MOI SO VOI MOCK (can nhap them, placements co dung):
+  SM_WallB, SM_WallC  bien the SM_Wall, cung pivot, cung UCX. B khong lo ban ten; C lo ban lech va mot mieng tuong gay. 38 tuong tron 13/13/12
+  SM_RubbleB      bien the cua SM_Rubble
+  SM_RubbleMound  go do nat 15 x 13 x 4 m, duoi thap trai
+  SM_MossMound    go da 19 x 13 x 3,5 m, bac da o suon, mat tren phu reu; chan thap phai va tuong dong nam
+  SM_Ivy          day leo, the la, khong va cham, KHONG bat Nanite (masked, 2 mat). 37 vat x 10.674 tam giac: theo doi FPS, bot dan tu cac vat ti le nho
+
+NHAP FBX
+  Nanite BAT cho moi SM tru SM_Ivy. Normal Import Method = Import Normals (hoac Import Normals and Tangents), khong Recompute.
+  Vertex Color Import Option = REPLACE (bat buoc, mau dinh la mask). Mau dinh xuat TUYEN TINH, node Vertex Color doc thang 0..1, khong doi gamma.
+  Va cham: dung UCX trong file, tat Auto Generate Collision. 1 kenh UV (lap). Lightmap khong can (Lumen).
+  UV: 1 don vi UV = 4 m (2048 px / 4 m = 512 px/m). SM_Rock, SM_MossMound: 1 UV = 3 m.
+
+SLOT VAT LIEU -> TEXTURE (ten slot moi, khong con M_Stone/M_StoneDark/M_Moss)
+  M_Masonry     models/moi-truong/textures/Castle/T_Masonry_{BC,N,ORM}      than tuong
+  M_CastleTrim  models/moi-truong/textures/Castle/T_CastleTrim_{BC,N,ORM}   go, vien vom, da goc, da mu, mat vo, loi tuong, dong do
+                dai doc tu duoi len: 0-1,5 m loi tuong | 1,5-2,75 m da got | 2,75-4 m mat da vo
+  M_Rock        models/moi-truong/textures/Island/T_Rock_{BC,N,ORM}         SM_Rock, SM_MossMound (texture cua track Dao)
+  M_Ivy         models/moi-truong/textures/Castle/T_Ivy_{BC,N,ORM}          BC co alpha, Masked nguong 0,4, Two Sided Foliage, BC *= lerp(0.55,1.35,B), Roughness 0,82, Specular 0,25
+  Lop reu dung chung: models/moi-truong/textures/Island/T_Moss_{BC,N,ORM}
+  BC sRGB. N DirectX (khong lat G), Normalmap. ORM Masks, tat sRGB: R=AO G=Roughness B=Metallic(0).
+  SM -> slot: SM_Rock, SM_MossMound = M_Rock. SM_Boulder, SM_Rubble, SM_RubbleB, SM_RubbleMound = M_CastleTrim. SM_Ivy = M_Ivy. Con lai = M_Masonry + M_CastleTrim.
+
+MAU DINH:  R = reu   G = ban, hoc toi   B = bien thien sang toi   A = uot, vet nuoc chay (khong phai gio)
+
+CONG THUC (dung cho M_Masonry, M_CastleTrim, M_Rock; ban Blender o models/moi-truong/script/a17_mat.py)
+  ss(a,b,x)=SmoothStep. V = vertex color. O = ORM. UVm = UV*3 cho reu.
+  n1 = nhieu the gioi chu ky ~0,6 m, 4 octave   n2 = ~0,17 m, 6 octave   n3 = ~6 m, 2 octave   (moi cai 0..1, tru 0,5)
+  1 BC  *= lerp(0.70, 1.22, V.B) + 0.45*n3
+  2 g    = ss(0.12, 0.95, V.G + 0.35*n1 + 0.22*(1-O.R));      BC = lerp(BC, BC*(0.30,0.27,0.22), 0.72*g)
+  3 m    = V.R*MossAmount*(1 + 0.25*N_world.x) + 0.50*(1-O.R) + 0.55*n1 + 1.0*n2 + 0.55*n3 + 0.25*(T_Moss_ORM.R-0.49)
+    m    = ss(0.29, 0.72, m)          (N_world.x > 0 la huong bac: reu day hon phia bac)
+    Cm   = lerp(T_Moss*(1.75,1.40,0.85), T_Moss, ss(-0.12,0.16,n3)) * lerp(1.1, 0.6, V.G);     BC = lerp(BC, Cm, 0.92*m)
+  4 w    = ss(0.25, 0.95, V.A + 0.4*n1);                       BC = lerp(BC, BC*0.5, 0.42*w)
+  5 Roughness = lerp(O.G*lerp(1, 0.62, w), 0.93, m)
+  6 Normal = lerp(N, T_Moss_N(UVm), 0.75*m) roi chuan hoa.  AO = O.R.  Metallic 0.
+  Tham so nen mo ra: MossAmount (1.0), GrimeAmount (0.72), Wetness (0.42), Tint. MI rieng cho cong va tuong de chinh doc lap.
+  n1, n2, n3 co the lay tu 1 texture nhieu lap theo toa do the gioi thay cho node Noise de nhe hon.
+
+DUNG LAI: models/moi-truong/script/a17_run.sh (texture -> npz -> FBX + CastleKit.blend -> placements -> anh), kiem: a17_05_check.py.

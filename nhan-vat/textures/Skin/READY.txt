@@ -1,0 +1,7 @@
+A12 da, mặt, mắt: xong 2026-12-23. Normal = DirectX (kênh xanh đã lật MỘT lần từ map bake OpenGL, đừng lật thêm).
+T_Head_BC/N/ORM 4096, T_Body_BC/N/ORM 4096, T_Eye_BC/N/ORM 1024. BC sRGB; N, ORM, SSS tuyến tính. ORM: R=AO G=Roughness B=Metallic(0).
+T_Skin_SSS 2048: R = độ mỏng của head (UV head), G = độ mỏng của body (UV body1), B trống. Sáng = mỏng, dùng làm Opacity cho Subsurface Profile.
+Normal head/body đã tính theo tangent của body_low1_fix (Body_under.blend, Subsurf 1). Đổi mức chia hoặc pháp tuyến thân thì chạy lại 01b, 02b, 04.
+Lông mi: models/nhan-vat/blender/Knight_Eyelash.blend, eyelash_l + eyelash_r (546 tam giác mỗi bên), tọa độ như Knight_v003, slot vật liệu 'head' dùng chung T_Head, nhóm đỉnh 'head' 100%, cần vật liệu hai mặt.
+Chỉnh lại: sửa cường độ/màu trong models/nhan-vat/nguon/Skin/skin_params.json rồi chạy a12_skin_04_compose.py <tạm> <ra> head body noi eye sss.
+Thứ tự đầy đủ: 00_src, 00b_bones(Knight_mock), 01_mesh(Knight_v003), 01b_body_l1, 02_maps, 02b_normal, 03_masks, 06_lash, 04_compose, 05_render.

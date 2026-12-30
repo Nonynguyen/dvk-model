@@ -1,0 +1,277 @@
+{
+ "now": "Đã xong cả 9 bước",
+ "finished": true,
+ "steps": [
+  {
+   "short": "Đo",
+   "title": "Đo concept",
+   "text": "Xoay thẳng ảnh concept theo trục giáo rồi đo từng bộ phận.",
+   "st": "done",
+   "notes": [
+    "Lấy tay cầm Ø3,2 cm làm mốc, giáo dài khoảng 247 cm.",
+    "Gốc tọa độ ở giữa tay cầm quấn, mũi hướng +Z, như kiếm."
+   ],
+   "imgs": [
+    [
+     "01_do.jpg",
+     "Ảnh đã xoay thẳng và nâng sáng để đo",
+     1798152933
+    ]
+   ]
+  },
+  {
+   "short": "Dáng",
+   "title": "Khớp dáng lên ảnh",
+   "text": "Một hàm hình dạng dùng chung cho lưới low và high, vẽ chồng lên ảnh gốc. Hồng là lưỡi và cánh, xanh lá là dải vàng, vàng là khối tròn.",
+   "st": "done",
+   "notes": [
+    "Giữ đúng vết nứt bên trái lưỡi và khe hở xuyên thủng như concept."
+   ],
+   "imgs": [
+    [
+     "02_khop.jpg",
+     "Đường dựng chồng lên concept",
+     1798152933
+    ]
+   ]
+  },
+  {
+   "short": "Retopo",
+   "title": "Retopology lưới low trong Blender",
+   "text": "Dựng thẳng trong Blender: hàng tứ giác chạy theo chiều lưỡi, vòng khép quanh thân, đỉnh bám đúng góc vết nứt.",
+   "st": "done",
+   "table": [
+    [
+     "Bản",
+     "Tam giác"
+    ],
+    [
+     "LOD0",
+     "4.566"
+    ],
+    [
+     "LOD1",
+     "1.886"
+    ],
+    [
+     "LOD2",
+     "778"
+    ],
+    [
+     "Kiếm LOD0 để so",
+     "6.846"
+    ]
+   ],
+   "notes": [
+    "97,4% tứ giác, không có ngon; tam giác chỉ ở mũi nhọn.",
+    "Bản tứ giác để chỉnh tay là GIAO_quad trong Giao_Mau.blend."
+   ],
+   "imgs": [
+    [
+     "03_luoi.jpg",
+     "Lưới tứ giác: lưỡi, đầu giáo, mũi chân",
+     1798154238
+    ]
+   ]
+  },
+  {
+   "short": "UV",
+   "title": "Trải UV",
+   "text": "59 đảo trong một ảnh 4096. Hai mặt có chỗ riêng nên có thể mòn khác nhau.",
+   "st": "done",
+   "table": [
+    [
+     "Phép kiểm",
+     "Kết quả"
+    ],
+    [
+     "Điểm hai tam giác cùng phủ",
+     "0"
+    ],
+    [
+     "Tam giác lật",
+     "0"
+    ],
+    [
+     "Tam giác diện tích 0",
+     "0"
+    ],
+    [
+     "Độ phủ",
+     "69,2%"
+    ],
+    [
+     "Mật độ (giữa)",
+     "60 px/cm; 90% mặt nằm trong 48 đến 76"
+    ],
+    [
+     "Kiếm để so",
+     "25 đến 41 px/cm"
+    ]
+   ],
+   "imgs": [
+    [
+     "04_uv.png",
+     "Bố cục UV; màu theo nhóm bộ phận",
+     1798152933
+    ]
+   ]
+  },
+  {
+   "short": "Hoa văn",
+   "title": "Hoa văn theo nét khắc của kiếm",
+   "text": "Cuộn xoắn, lá móc và hạt tròn vẽ bằng đúng bộ nét của chắn tay kiếm, đặt vào cánh, khối đầu và vòng chặn.",
+   "st": "done",
+   "notes": [
+    "Hoa văn chi tiết là phần sáng tác theo kiếm, vì ảnh concept quá nhỏ để đọc từng nét."
+   ],
+   "imgs": [
+    [
+     "05_dau.jpg",
+     "Cánh và khối đầu",
+     1798152933
+    ],
+    [
+     "05_vong.jpg",
+     "Vòng chặn, lặp 4 lần quanh thân",
+     1798152933
+    ]
+   ]
+  },
+  {
+   "short": "High",
+   "title": "Lưới high",
+   "text": "6,2 triệu đỉnh. Gờ, hoa văn, rãnh, vết gãy đều là khối thật.",
+   "st": "done",
+   "imgs": [
+    [
+     "06_high.jpg",
+     "Lưới high, bản trước khi sửa rãnh tay cầm",
+     1798152933
+    ]
+   ]
+  },
+  {
+   "short": "Bake",
+   "title": "Bake high sang low",
+   "text": "Bake bằng Cycles ở 4096, chia 7 cụm để tia không bắn sang bộ phận bên cạnh.",
+   "st": "done",
+   "notes": [
+    "Tia trượt dưới 0,8% ở mọi cụm, lấp từ pixel lân cận.",
+    "Normal xuất kiểu DirectX, như kiếm."
+   ],
+   "imgs": [
+    [
+     "07_bake.jpg",
+     "Normal và AO",
+     1798154240
+    ]
+   ]
+  },
+  {
+   "short": "Màu",
+   "title": "Lên màu theo bảng màu của kiếm",
+   "text": "Vật liệu nằm trong Giao.spp: 21 lớp màu, 20 lớp có mask, theo bảng màu của kiếm; thép nền sẫm hơn theo concept.",
+   "st": "done",
+   "notes": [
+    "Đã sửa sau lượt đầu: thép trông như vân gỗ, tay cầm phản sáng zíc-zắc, một đường kẻ thừa ở mảnh lưỡi trái, nền hoa văn tối hơn kiếm.",
+    "Texture trong models/giao/textures nay xuất từ Painter."
+   ],
+   "imgs": [
+    [
+     "08_painter.jpg",
+     "Render bằng texture xuất từ Painter",
+     1798155353
+    ],
+    [
+     "08_can.jpg",
+     "Đầu giáo, tay cầm, mũi chân",
+     1798154240
+    ],
+    [
+     "08_luoi.jpg",
+     "Vết nứt và khe hở",
+     1798154240
+    ],
+    [
+     "08_tex.jpg",
+     "Ba texture: BC, N, ORM",
+     1798154240
+    ]
+   ],
+   "table": [
+    [
+     "So với bản tính bằng script",
+     "Lệch trên thang 255"
+    ],
+    [
+     "Màu",
+     "tối đa 3"
+    ],
+    [
+     "Độ nhám",
+     "trung bình 2,6"
+    ],
+    [
+     "Kim loại",
+     "trung bình 0,9"
+    ]
+   ]
+  },
+  {
+   "short": "Kiểm",
+   "title": "Xuất FBX, nhập lại và so với concept",
+   "text": "Đo và render trên tệp FBX đã nhập lại, đặt cạnh ảnh gốc và cây kiếm.",
+   "st": "done",
+   "table": [
+    [
+     "Kiểm",
+     "Kết quả"
+    ],
+    [
+     "FBX nhập lại",
+     "4.566 / 1.886 / 778 tam giác; 246,9 cm; 1 vật liệu; tỉ lệ 1"
+    ],
+    [
+     "Lỗi lưới",
+     "0 mặt diện tích 0, 0 cạnh chung quá 2 mặt, 0 đỉnh lẻ"
+    ],
+    [
+     "Viền so với concept",
+     "Trùng khoảng 0,90 toàn cây; lưỡi 0,94; mũi chân 0,80"
+    ],
+    [
+     "Unreal",
+     "Chưa thử"
+    ]
+   ],
+   "notes": [
+    "Còn khác concept: mũi chân dày và sáng hơn, viền vàng to hơn; hai đầu ngọn lửa vàng trên thân ít uốn hơn.",
+    "Concept chỉ có một góc nhìn, nên mặt sau lặp lại theo mặt trước."
+   ],
+   "imgs": [
+    [
+     "09_sosanh.jpg",
+     "Từng cặp: concept bên trái, mô hình bên phải",
+     1798154240
+    ],
+    [
+     "09_kiem.jpg",
+     "Cạnh cây kiếm, đúng tỉ lệ",
+     1798154240
+    ],
+    [
+     "09_kiem_can.jpg",
+     "Cận đầu giáo và chắn tay kiếm",
+     1798154240
+    ],
+    [
+     "09_sau.jpg",
+     "Mặt sau",
+     1798154240
+    ]
+   ]
+  }
+ ],
+ "time": "06:35:53"
+}

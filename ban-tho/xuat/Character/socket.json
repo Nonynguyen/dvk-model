@@ -1,0 +1,473 @@
+{
+ "socket_kiem": {
+  "xuong": "Sword_R",
+  "cha": "hand_r",
+  "la_xuong_that_trong_skeleton": true,
+  "cach_gan": "Gan Static Mesh Component SM_KiemVong vao Mesh cua nhan vat tai ten Sword_R, SnapToTarget vi tri va goc, relative location (0,0,0), rotation (0,0,0), scale 1. Khong can xoay bu.",
+  "truc": {
+   "+Z xuong": "mui kiem (+Z kiem)",
+   "+X xuong": "canh chem huong ra ngoai khop ngon (+X kiem; kiem doi xung +-X)",
+   "Y xuong": "phap tuyen long ban tay (be mat phang luoi)",
+   "goc xuong": "giua can kiem (goc file FBX kiem)"
+  },
+  "ly_do": "Truc xuong trong Blender trung truc cuc bo cua kiem; UE lat Y cho ca xuong lan static mesh nhu nhau nen gan identity la khop.",
+  "kiem_da_thu_m": {
+   "mui_z": 1.274,
+   "duoi_z": -0.286,
+   "mep_tren_chan_tay_z": 0.081,
+   "be_ngang_chan_tay": 0.283
+  },
+  "can_kiem_toi_da": "duong kinh can khoang 3.2 cm, phan nam dai khoang 10 cm quanh goc",
+  "rest_blender_m": {
+   "pos": [
+    -0.66743,
+    -0.09613,
+    1.19942
+   ],
+   "X": [
+    -0.76506,
+    0.31666,
+    -0.56073
+   ],
+   "Y": [
+    0.54689,
+    -0.14024,
+    -0.82537
+   ],
+   "Z": [
+    -0.34,
+    -0.93812,
+    -0.06588
+   ]
+  },
+  "offset_so_voi_hand_r_trong_truc_hand_r_m": [
+   -0.03863,
+   0.08985,
+   0.01196
+  ]
+ },
+ "toc_tam": {
+  "mesh": "SM_HairTemp",
+  "gan_vao_xuong": "head",
+  "cach_gan": "SnapToTarget, relative transform identity, scale 1",
+  "luu_y": "Pivot = goc xuong head va luoi DA duoc quay san sang he truc cuc bo cua xuong head, nen xem rieng asset se thay nam nghieng; gan identity vao xuong head thi dung.",
+  "goc_xuong_head_rest_ue_cm": [
+   -0.0,
+   0.0,
+   176.5
+  ],
+  "goc_xuong_head_rest_blender_m": [
+   -0.0,
+   -0.0,
+   1.765
+  ],
+  "offset": [
+   0,
+   0,
+   0
+  ],
+  "tam_giac": 29106
+ },
+ "phien_ban": 3,
+ "xuong_Sword_R_co_key_vi_tri": "Idle va hai dau Slash: kiem truot trong ban tay (tay dat tren duoi kiem). Giu Translation Retargeting cua Sword_R = Animation",
+ "slot_vat_lieu": {
+  "M_Head": {
+   "bo_texture_goc": "head",
+   "mau_tuyen_tinh": [
+    0.8308,
+    0.6105,
+    0.5149,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.45
+  },
+  "M_Body": {
+   "bo_texture_goc": "body1",
+   "mau_tuyen_tinh": [
+    0.8308,
+    0.6105,
+    0.5149,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.45
+  },
+  "M_Eye": {
+   "bo_texture_goc": "eyes1",
+   "mau_tuyen_tinh": [
+    0.0685,
+    0.1384,
+    0.4621,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.08
+  },
+  "M_ArmorUpper": {
+   "bo_texture_goc": "armor_upper1",
+   "mau_tuyen_tinh": [
+    0.0685,
+    0.0762,
+    0.1119,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.38
+  },
+  "M_ArmorLower": {
+   "bo_texture_goc": "blinn29",
+   "mau_tuyen_tinh": [
+    0.0931,
+    0.1022,
+    0.1683,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.35
+  },
+  "M_Chainmail": {
+   "bo_texture_goc": "blinn35",
+   "mau_tuyen_tinh": [
+    0.0242,
+    0.0262,
+    0.0331,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.45
+  },
+  "M_ClothUpper": {
+   "bo_texture_goc": "blinn34",
+   "mau_tuyen_tinh": [
+    0.0802,
+    0.1022,
+    0.1878,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.32
+  },
+  "M_Cloth": {
+   "bo_texture_goc": "blinn34",
+   "mau_tuyen_tinh": [
+    0.2747,
+    0.4342,
+    0.6867,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.3
+  },
+  "M_Silver": {
+   "bo_texture_goc": "blinn31",
+   "mau_tuyen_tinh": [
+    0.1559,
+    0.162,
+    0.1878,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.35
+  },
+  "M_Glove": {
+   "bo_texture_goc": "blinn31",
+   "mau_tuyen_tinh": [
+    0.0369,
+    0.0409,
+    0.0578,
+    1.0
+   ],
+   "metal": 0.6,
+   "rough": 0.45
+  },
+  "M_LeatherBlue": {
+   "bo_texture_goc": "armor_upper1",
+   "mau_tuyen_tinh": [
+    0.2747,
+    0.402,
+    0.5647,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.5
+  },
+  "M_Gem": {
+   "bo_texture_goc": "blinn31",
+   "mau_tuyen_tinh": [
+    0.0044,
+    0.107,
+    0.2747,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.08
+  },
+  "M_Gold": {
+   "bo_texture_goc": "hon hop: ornament giay = UV blinn29, vien vay/khan = UV blinn34, vien vong co tay trai = UV armor_upper1 (khong gan normal map chung)",
+   "mau_tuyen_tinh": [
+    0.4793,
+    0.2384,
+    0.0284,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.3
+  }
+ },
+ "vai_chuyen_mau": {
+  "ghi_chu": "dung Pre-Skinned Local Position Z (cm) lam alpha; mau sRGB uoc luong bang mat tu anh concept",
+  "M_ClothUpper": {
+   "z_cm_thap_cao": [
+    94.7,
+    127.1
+   ],
+   "mau_duoi": "8FA6CC",
+   "mau_tren": "3E4664"
+  },
+  "M_Cloth": {
+   "z_cm_thap_cao": [
+    -0.5,
+    162.0
+   ],
+   "mau_duoi": "A3A6D0",
+   "mau_tren": "8FB0D8"
+  }
+ },
+ "huong_nhan_vat": "Mat nhin -Y Blender = +Y UE; xoay Mesh component yaw -90 de nhin +X. root o san, giua hai chan.",
+ "clip": {
+  "AS_Idle": {
+   "fps": 30,
+   "khung": [
+    0,
+    90
+   ],
+   "giay": 3.0,
+   "lap": true
+  },
+  "AS_Walk": {
+   "fps": 30,
+   "khung": [
+    0,
+    24
+   ],
+   "giay": 0.8,
+   "lap": true,
+   "toc_do_cm_s": 180
+  },
+  "AS_Run": {
+   "fps": 30,
+   "khung": [
+    0,
+    20
+   ],
+   "giay": 0.6667,
+   "lap": true,
+   "toc_do_cm_s": 420
+  },
+  "AS_Slash": {
+   "fps": 30,
+   "khung": [
+    0,
+    40
+   ],
+   "giay": 1.3333,
+   "lap": false,
+   "notify_khung": 21,
+   "notify_giay": 0.7,
+   "moc": {
+    "tay_tren_duoi_kiem": [
+     0,
+     2
+    ],
+    "tay_nam_can": [
+     7,
+     32
+    ],
+    "lay_da": 16,
+    "bo_xuong": 18,
+    "luoi_nhanh_nhat": 21,
+    "theo_da": 25,
+    "tay_ve_duoi_kiem": 40
+   }
+  }
+ },
+ "moc_doi_chieu_component_space_UE": {
+  "AS_Idle@0": {
+   "Sword_R_pos_cm": [
+    -70.21,
+    11.98,
+    127.32
+   ],
+   "mui_kiem_huong(+Z)": [
+    0.0448,
+    0.0747,
+    -0.9962
+   ],
+   "canh_chem_huong(+X)": [
+    -0.9941,
+    -0.0957,
+    -0.0519
+   ],
+   "head_pos_cm": [
+    0.19,
+    -2.08,
+    174.18
+   ]
+  },
+  "AS_Walk@0": {
+   "Sword_R_pos_cm": [
+    -54.0,
+    17.44,
+    110.8
+   ],
+   "mui_kiem_huong(+Z)": [
+    -0.2451,
+    -0.6545,
+    -0.7152
+   ],
+   "canh_chem_huong(+X)": [
+    -0.0651,
+    0.7472,
+    -0.6615
+   ],
+   "head_pos_cm": [
+    -1.05,
+    5.13,
+    171.61
+   ]
+  },
+  "AS_Run@0": {
+   "Sword_R_pos_cm": [
+    -57.0,
+    29.51,
+    113.37
+   ],
+   "mui_kiem_huong(+Z)": [
+    -0.3256,
+    -0.775,
+    -0.5417
+   ],
+   "canh_chem_huong(+X)": [
+    -0.0973,
+    0.5973,
+    -0.7961
+   ],
+   "head_pos_cm": [
+    -3.52,
+    19.31,
+    168.15
+   ]
+  },
+  "AS_Idle@45": {
+   "Sword_R_pos_cm": [
+    -70.21,
+    11.98,
+    127.32
+   ],
+   "mui_kiem_huong(+Z)": [
+    0.0448,
+    0.0747,
+    -0.9962
+   ],
+   "canh_chem_huong(+X)": [
+    -0.9941,
+    -0.0957,
+    -0.0519
+   ],
+   "head_pos_cm": [
+    0.62,
+    -2.08,
+    174.18
+   ]
+  },
+  "AS_Slash@0": {
+   "Sword_R_pos_cm": [
+    -70.21,
+    11.98,
+    127.32
+   ],
+   "mui_kiem_huong(+Z)": [
+    0.0448,
+    0.0747,
+    -0.9962
+   ],
+   "canh_chem_huong(+X)": [
+    -0.9941,
+    -0.0957,
+    -0.0519
+   ],
+   "head_pos_cm": [
+    0.4,
+    -2.08,
+    174.18
+   ]
+  },
+  "AS_Slash@16": {
+   "Sword_R_pos_cm": [
+    -42.0,
+    5.0,
+    173.0
+   ],
+   "mui_kiem_huong(+Z)": [
+    -0.1196,
+    -0.6178,
+    0.7772
+   ],
+   "canh_chem_huong(+X)": [
+    -0.2854,
+    0.7712,
+    0.5691
+   ],
+   "head_pos_cm": [
+    -2.98,
+    -14.31,
+    171.09
+   ]
+  },
+  "AS_Slash@21": {
+   "Sword_R_pos_cm": [
+    1.05,
+    59.4,
+    124.17
+   ],
+   "mui_kiem_huong(+Z)": [
+    0.4866,
+    0.7334,
+    0.4746
+   ],
+   "canh_chem_huong(+X)": [
+    -0.4052,
+    0.6708,
+    -0.6211
+   ],
+   "head_pos_cm": [
+    16.01,
+    25.0,
+    163.55
+   ]
+  },
+  "AS_Slash@25": {
+   "Sword_R_pos_cm": [
+    26.0,
+    46.0,
+    103.0
+   ],
+   "mui_kiem_huong(+Z)": [
+    0.9213,
+    0.3204,
+    -0.2203
+   ],
+   "canh_chem_huong(+X)": [
+    -0.3807,
+    0.8589,
+    -0.3427
+   ],
+   "head_pos_cm": [
+    21.68,
+    22.56,
+    162.65
+   ]
+  }
+ }
+}

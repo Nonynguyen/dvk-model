@@ -1,0 +1,9 @@
+Nhan vat v3 - da nhap lai FBX va do. Thay READY_v2. Xuong, slot (13), ten file giu nguyen.
+AS_Idle   MOI: tay phai dat tren duoi kiem, mui cham san (z = 0,4 cm). 90 khung, lap
+AS_Slash  MOI: 40 khung = 1,333 s. 0-6 tay truot tu duoi kiem xuong can, 33-40 tro ve. Dau va cuoi trung AS_Idle khung 0
+          Notify luoi nhanh nhat: khung 21 = 0,700 s (v2 la khung 17)
+AS_Walk, AS_Run: dong tac nhu v2
+AS_Idle_grip.fbx: Idle cu (nam can), file du phong
+Sword_R co key VI TRI trong Idle va hai dau Slash: Translation Retargeting cua xuong nay phai la Animation, khong dung Skeleton
+Blend Idle <-> Walk/Run: 0,20 s. Trong ~0,1 s giua blend, ban tay khong cham kiem; mui lun san toi 0,7 cm
+Mau, metal, rough, bo texture goc: socket.json > slot_vat_lieu ; chuyen mau vai: vai_chuyen_mau

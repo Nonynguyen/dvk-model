@@ -1,0 +1,59 @@
+"""Buoc 4: bake HIGH -> LOW (Cycles), tung nhom, 4096, khu rang cua bang dich UV nua pixel.  -- <tam> <nhom,nhom> <ten ra>"""
+import bpy, sys, time
+import numpy as np
+T, GR, OUT = sys.argv[sys.argv.index("--") + 1:][:3]; ONLYN = 'normal' in sys.argv; RES = 4096; sc = bpy.context.scene; sc.render.engine = 'CYCLES'
+pr = bpy.context.preferences.addons['cycles'].preferences
+try:
+    pr.compute_device_type = 'OPTIX'; pr.get_devices()
+    for d in pr.devices: d.use = d.type == 'OPTIX'
+    sc.cycles.device = 'GPU'
+except Exception as e: print("CPU:", e)
+if not sc.world: sc.world = bpy.data.worlds.new("w")
+sc.world.light_settings.distance = .02; bk = sc.render.bake; bk.use_selected_to_active, bk.use_cage, bk.margin, bk.use_clear = True, False, 0, True
+bk.normal_space = 'TANGENT'; bk.normal_r, bk.normal_g, bk.normal_b = 'POS_X', 'NEG_Y', 'POS_Z'
+for c in bpy.data.collections: c.hide_render = c.hide_viewport = False
+lows = {o.name[4:]: o for o in bpy.data.objects if o.name.startswith("LOW_")}; highs = {o.name[5:]: o for o in bpy.data.objects if o.name.startswith("HIGH_")}
+for o in bpy.data.objects:
+    if not o.name.startswith(("LOW_", "HIGH_")): o.hide_render = True
+img = bpy.data.images.new("bk", RES, RES, alpha=True, float_buffer=True); img.colorspace_settings.name = 'Non-Color'
+m = bpy.data.materials["Riu"]; m.use_nodes = True; tx = m.node_tree.nodes.new('ShaderNodeTexImage'); tx.image = img; m.node_tree.nodes.active = tx
+hm = bpy.data.materials.new("bakeHigh"); hm.use_nodes = True; hn = hm.node_tree; hn.nodes.clear(); N = hn.nodes.new
+out, em, at, geo, mp = N('ShaderNodeOutputMaterial'), N('ShaderNodeEmission'), N('ShaderNodeVertexColor'), N('ShaderNodeNewGeometry'), N('ShaderNodeVectorMath')
+mp.operation = 'MULTIPLY_ADD'; mp.inputs[1].default_value = (1, 1, .35); mp.inputs[2].default_value = (.5, .5, .6); hn.links.new(geo.outputs['Position'], mp.inputs[0]); hn.links.new(em.outputs[0], out.inputs[0])
+for h in highs.values(): h.data.materials.clear(); h.data.materials.append(hm)
+def raster(ob):
+    me = ob.data; n = len(me.polygons); uv = np.zeros(n * 6, np.float32); me.uv_layers[0].data.foreach_get('uv', uv); uv = uv.reshape(n, 3, 2).astype(float) * RES - .5; isl = np.zeros(n, np.int32); me.attributes['island'].data.foreach_get('value', isl); o = np.zeros((RES, RES), np.int16)
+    for t, i in zip(uv, isl):
+        lo, hi = np.maximum(np.ceil(t.min(0)).astype(int), 0), np.minimum(np.floor(t.max(0)).astype(int), RES - 1)
+        if (hi < lo).any(): continue
+        X, Y = np.meshgrid(np.arange(lo[0], hi[0] + 1), np.arange(lo[1], hi[1] + 1)); d = (t[1, 0] - t[0, 0]) * (t[2, 1] - t[0, 1]) - (t[2, 0] - t[0, 0]) * (t[1, 1] - t[0, 1])
+        if abs(d) < 1e-9: continue
+        a = ((X - t[0, 0]) * (t[2, 1] - t[0, 1]) - (t[2, 0] - t[0, 0]) * (Y - t[0, 1])) / d; b = ((t[1, 0] - t[0, 0]) * (Y - t[0, 1]) - (X - t[0, 0]) * (t[1, 1] - t[0, 1])) / d
+        o[lo[1]:hi[1] + 1, lo[0]:hi[0] + 1][(a >= -1e-6) & (b >= -1e-6) & (a + b <= 1 + 1e-6)] = i + 1
+    return o
+buf = np.zeros(RES * RES * 4, np.float32); JIT = [(-.25, -.25), (.25, .25), (-.25, .25), (.25, -.25)]; res = {}
+for g in GR.split(","):
+    t0 = time.time(); lo, hi = lows[g], highs[g]; isl = raster(lo); idx = np.flatnonzero(isl.ravel()); acc = {}
+    bpy.ops.object.select_all(action='DESELECT'); hi.select_set(True); lo.select_set(True); bpy.context.view_layer.objects.active = lo
+    for o in lows.values(): o.hide_render = o is not lo
+    bk.cage_extrusion, bk.max_ray_distance = {'hub': (.0045, .009), 'keys': (.0016, .0045), 'gem': (.003, .007)}.get(g, (.0028, .0075)); uvl = lo.data.uv_layers[0].data; uv0 = np.zeros(len(uvl) * 2, np.float32); uvl.foreach_get('uv', uv0)
+    def bake(kind, j):
+        uvl.foreach_set('uv', (uv0.reshape(-1, 2) + (np.array(j) / RES)).astype(np.float32).ravel()); lo.data.update()
+        for k, o in highs.items(): o.hide_render = kind != 'AO' and k != g
+        sc.cycles.samples = 64 if kind == 'AO' else 1
+        if kind in ('MatA', 'MatB', 'Curv'): at.layer_name = kind; hn.links.new(at.outputs[0], em.inputs[0])
+        elif kind == 'POS': hn.links.new(mp.outputs[0], em.inputs[0])
+        bpy.ops.object.bake(type={'NORMAL': 'NORMAL', 'AO': 'AO'}.get(kind, 'EMIT')); img.pixels.foreach_get(buf); return buf.reshape(-1, 4)[idx, :3].copy()
+    hit = {}; W = 0
+    for n, j in enumerate([] if ONLYN else JIT[:2]):
+        p = bake('POS', j); h = (p.sum(1) > 1e-4)[:, None].astype(np.float32); hit[n] = h; W = W + h; acc['POS'] = acc.get('POS', 0) + p * h
+        for k in ('MatA', 'MatB', 'Curv'): acc[k] = acc.get(k, 0) + bake(k, j) * h
+    for k in () if ONLYN else ('POS', 'MatA', 'MatB', 'Curv'): acc[k] = acc[k] / np.maximum(W, 1)
+    n_ = 0
+    for j in JIT: a = bake('NORMAL', j); h = (a.sum(1) > 1e-4)[:, None]; n_ = n_ + (a * 2 - 1) * h
+    acc['NORMAL'] = n_ / np.maximum(np.linalg.norm(n_, axis=1, keepdims=True), 1e-6); 
+    if ONLYN: uvl.foreach_set('uv', uv0); res[g + '_NORMAL'] = acc['NORMAL'].astype(np.float16); res[g + '_idx'] = idx.astype(np.int32); print('N', g, f'{time.time()-t0:.0f}s', flush=True); continue
+    acc['AO'] = bake('AO', (0, 0))[:, :1]; uvl.foreach_set('uv', uv0)
+    for k, v in acc.items(): res[f"{g}_{k}"] = v.astype(np.float32 if k == 'POS' else np.float16)
+    res[g + "_idx"] = idx.astype(np.int32); res[g + "_isl"] = isl.ravel()[idx]; res[g + "_hit"] = (W[:, 0] > 0); print(f"BAKE {g}: {len(idx)} px, truot {100*(W==0).mean():.2f}%, AO tb {acc['AO'].mean():.2f}, {time.time()-t0:.0f}s", flush=True)
+np.savez(f"{T}/bake_{OUT}.npz", **res)

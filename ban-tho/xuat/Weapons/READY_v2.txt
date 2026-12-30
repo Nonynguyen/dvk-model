@@ -1,0 +1,25 @@
+SM_KiemVong.fbx v2b (concept, 156 cm) - do sau khi nhap lai FBX vao canh trong, don vi cm, truc cuc bo
+Thay doi so voi v2: can xoan 3 soi tron, day hon; mau vang; them mau dinh Cavity. Chieu dai, luoi, chan tay, goc GIU NGUYEN.
+
+z_min = -28.60   (day duoi kiem)
+z_max = +127.40  (mui)
+chan_tay: mep tren z = +8.08 (do tai |x| 6-8 cm), goc duoi hai dau canh z = +15.72, sung om can nho len toi z = +3.7
+goc_luoi z = +14.40 (luoi 113.0 cm)
+goc toa do (0,0,0) = diem nam tay phai; mui +Z, canh chem +-X
+be ngang chan tay (X) = 28.3 ; day lon nhat (Y) = 5.74
+tam giac = 8852 ; slot = M_Steel, M_Gold, M_Silver (khong con M_Leather)
+
+[TRACK NHAN VAT] CAN DA DAY HON - can kiem lai do khep ngon tay
+duong kinh vong bao quanh diem nam (|z| < 3.4) = 3.57   (ban truoc 3.20)
+do bang thuoc kep tuy huong = 3.10 den 3.49 (tiet dien 3 mui, xoan 1 vong / 16 cm)
+ngoai vung nam: vong bao phinh toi ~4.1 (phia duoi kiem), ~3.8 (sat chan tay)
+
+[TRACK UE] mau de xuat, sRGB hex, Metallic 1. Do bang mat theo anh concept, chua thu trong UE.
+M_Gold cua KIEM: go noi #C7AF81, ranh #523F27, Roughness 0.36
+  Neu chua dung mau dinh: dung mot mau #B39A6C.
+  Nen tao instance rieng cho kiem; M_Gold cua giap (#B8862F trong KNIGHT_ART_SPEC) dam hon, khong dung chung.
+M_Silver (can xoan, o bac): #A2AAC2, ranh = mau do x 0.22 (tuyen tinh), Roughness 0.24
+M_Steel (luoi, nen toi chan tay): #6C6F7F, Roughness 0.32
+Mau dinh "Cavity" (R=G=B; go = 1, ranh toi 0.3; thep = 1):
+  BaseColor = Lerp(mau ranh, mau go, Power(VertexColor.R, 2.2))  -> khop anh render.
+  Khi nhap FBX dat Vertex Color Import Option = Replace. Neu bo qua mau dinh thi mesh van dung duoc.

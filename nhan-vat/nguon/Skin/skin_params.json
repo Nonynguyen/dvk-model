@@ -1,0 +1,220 @@
+{
+ "ghi_chu": "Chỉnh cường độ (0..1) hoặc màu sRGB rồi chạy lại a12_skin_04_compose.py. Mask nằm cùng thư mục. Đổi hình mày thì chạy lại 03 rồi 04.",
+ "nen": "#EBCDBE",
+ "hinh": {
+  "may": {
+   "x_mm": [
+    14,
+    22,
+    32,
+    44,
+    54,
+    63
+   ],
+   "z_mm": [
+    1848.6,
+    1849.4,
+    1850.6,
+    1851.4,
+    1850.8,
+    1847.8
+   ],
+   "be_day_mm": [
+    5.2,
+    6.2,
+    6.0,
+    5.0,
+    3.4,
+    1.4
+   ]
+  }
+ },
+ "eye": {
+  "nhin_xuong_do": 3.5,
+  "ban_kinh_mong_do": 21.0,
+  "dong_tu": 0.36,
+  "mong": "#54749F",
+  "ao_mi": 0.85,
+  "long_trang": "#D3CFCB",
+  "mong_sang": "#9DB7DA"
+ },
+ "head": [
+  [
+   "Head_20_tran_vang",
+   "#EDD0B6",
+   0.55
+  ],
+  [
+   "Head_21_giua_mat_hong",
+   "#E9BDB0",
+   0.45
+  ],
+  [
+   "Head_22_cam_mat",
+   "#DFC6BE",
+   0.4
+  ],
+  [
+   "Head_30_ma",
+   "#E08C7A",
+   0.5
+  ],
+  [
+   "Head_31_choi_mui",
+   "#DF8E78",
+   0.4
+  ],
+  [
+   "Head_32_cam_hong",
+   "#E09A84",
+   0.28
+  ],
+  [
+   "Head_33_tai",
+   "#D9745E",
+   0.54
+  ],
+  [
+   "Head_34_chan_toc",
+   "#A18E8A",
+   0.55
+  ],
+  [
+   "Head_42_phan_mat",
+   "#C96C58",
+   0.84
+  ],
+  [
+   "Head_43_nep_mi",
+   "#96503F",
+   0.58
+  ],
+  [
+   "Head_44_phan_mi_duoi",
+   "#C8664C",
+   0.78
+  ],
+  [
+   "Head_47_duoi_mat",
+   "#D27C60",
+   0.52
+  ],
+  [
+   "Head_40_trong_mi",
+   "#D88880",
+   0.85
+  ],
+  [
+   "Head_41_khoe_mat",
+   "#C95A50",
+   0.45
+  ],
+  [
+   "Head_45_ke_mat",
+   "#2A2022",
+   0.88
+  ],
+  [
+   "Head_50_may_nen",
+   "#6F5F58",
+   0.72
+  ],
+  [
+   "Head_51_may_soi",
+   "#4C413B",
+   0.82
+  ],
+  [
+   "Head_52_mi_duoi",
+   "#75645D",
+   0.6
+  ],
+  [
+   "Head_46_not_ruoi",
+   "#3B2320",
+   0.78
+  ],
+  [
+   "Head_61_moi_quang",
+   "#DD8E82",
+   0.4
+  ],
+  [
+   "Head_60_moi",
+   "#C4504C",
+   0.7
+  ],
+  [
+   "Head_62_moi_long",
+   "#B9242C",
+   0.82
+  ],
+  [
+   "Head_64_ranh_moi",
+   "#94474A",
+   0.14
+  ],
+  [
+   "Head_63_khe_mieng",
+   "#7E2A2C",
+   0.65
+  ]
+ ],
+ "body": [
+  [
+   "Body_30_khop_ngon",
+   "#DF9484",
+   0.34
+  ],
+  [
+   "Body_31_dau_ngon",
+   "#E08C7C",
+   0.42
+  ],
+  [
+   "Body_32_khuyu_goi",
+   "#E0A08E",
+   0.3
+  ],
+  [
+   "Body_33_vai",
+   "#E4A594",
+   0.28
+  ],
+  [
+   "Body_34_gan_nhe",
+   "#B9B4C4",
+   0.13
+  ]
+ ],
+ "chung": {
+  "loang_do": 0.045,
+  "loang_vang": 0.035,
+  "hat_min": 0.014,
+  "ao_mau": 0.55,
+  "lom": 0.22,
+  "loi": 0.05,
+  "da_mong_hong": 0.3
+ },
+ "nham": {
+  "nen": 0.47,
+  "chu_T": 0.37,
+  "choi_mui": 0.34,
+  "ma": 0.45,
+  "moi": 0.38,
+  "mi_mat": 0.4,
+  "ke_mat": 0.35,
+  "chan_toc": 0.62,
+  "loang": 0.035,
+  "lo_chan_long": 0.1,
+  "bong_moi_duoi": 0.24
+ },
+ "normal": {
+  "cuong_do": 1.0,
+  "moi": 0.9,
+  "ranh_moi": 0.03
+ },
+ "ao": {
+  "cuong_do": 0.75
+ }
+}
