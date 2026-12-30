@@ -1,0 +1,74 @@
+[
+ {
+  "asset": "SM_Pho_Cho",
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0,
+  "yaw": 0.0,
+  "pitch": 0,
+  "roll": 0,
+  "scale": 1.0,
+  "group": "pho",
+  "collide": false
+ },
+ {
+  "asset": "SM_Pho_ChinhTay",
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0,
+  "yaw": 0.0,
+  "pitch": 0,
+  "roll": 0,
+  "scale": 1.0,
+  "group": "pho",
+  "collide": false
+ },
+ {
+  "asset": "SM_Pho_ChinhDong",
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0,
+  "yaw": 0.0,
+  "pitch": 0,
+  "roll": 0,
+  "scale": 1.0,
+  "group": "pho",
+  "collide": false
+ },
+ {
+  "asset": "SM_Pho_Hoi",
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0,
+  "yaw": 0.0,
+  "pitch": 0,
+  "roll": 0,
+  "scale": 1.0,
+  "group": "pho",
+  "collide": false
+ },
+ {
+  "asset": "SM_Pho_Gieng",
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0,
+  "yaw": 0.0,
+  "pitch": 0,
+  "roll": 0,
+  "scale": 1.0,
+  "group": "pho",
+  "collide": false
+ },
+ {
+  "asset": "SM_Pho_Ben",
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0,
+  "yaw": 0.0,
+  "pitch": 0,
+  "roll": 0,
+  "scale": 1.0,
+  "group": "pho",
+  "collide": false
+ }
+]

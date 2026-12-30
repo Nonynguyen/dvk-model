@@ -1,0 +1,72 @@
+{
+ "SM_Fauna_Qua_Dau": {
+  "tam_giac": 1580,
+  "dinh": 1040,
+  "kich_m": [
+   0.536,
+   0.155,
+   0.33
+  ],
+  "thap": 0.001
+ },
+ "SM_Fauna_Qua_Bay": {
+  "tam_giac": 1736,
+  "dinh": 1438,
+  "kich_m": [
+   0.498,
+   0.902,
+   0.104
+  ],
+  "thap": -0.052
+ },
+ "SM_Fauna_MongBien_Dau": {
+  "tam_giac": 1584,
+  "dinh": 1048,
+  "kich_m": [
+   0.627,
+   0.182,
+   0.386
+  ],
+  "thap": 0.001
+ },
+ "SM_Fauna_MongBien_Bay": {
+  "tam_giac": 1832,
+  "dinh": 1534,
+  "kich_m": [
+   0.547,
+   1.418,
+   0.122
+  ],
+  "thap": -0.061
+ },
+ "SM_Fauna_Chuot": {
+  "tam_giac": 1018,
+  "dinh": 580,
+  "kich_m": [
+   0.423,
+   0.071,
+   0.076
+  ],
+  "thap": 0.0
+ },
+ "SM_Fauna_Doi_Bay": {
+  "tam_giac": 1272,
+  "dinh": 858,
+  "kich_m": [
+   0.161,
+   0.518,
+   0.063
+  ],
+  "thap": -0.018
+ },
+ "SM_Fauna_Doi_Treo": {
+  "tam_giac": 568,
+  "dinh": 352,
+  "kich_m": [
+   0.058,
+   0.065,
+   0.158
+  ],
+  "thap": -0.155
+ }
+}
