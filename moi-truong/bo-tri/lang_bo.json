@@ -1,0 +1,72 @@
+[
+ {
+  "asset": "SM_Tree_C",
+  "x": 9573.0,
+  "y": 1862.9,
+  "nha": "hiephoi",
+  "dinh_trong_nha": 1438
+ },
+ {
+  "asset": "SM_Tree_A",
+  "x": 9738.7,
+  "y": 3287.8,
+  "nha": "hiephoi",
+  "dinh_trong_nha": 543
+ },
+ {
+  "asset": "SM_TreeBG_A",
+  "x": 9678.7,
+  "y": 2392.4,
+  "nha": "hiephoi",
+  "dinh_trong_nha": 12
+ },
+ {
+  "asset": "SM_TreeBG_B",
+  "x": 9235.1,
+  "y": 1593.7,
+  "nha": "hiephoi",
+  "dinh_trong_nha": 160
+ },
+ {
+  "asset": "SM_TreeBG_B",
+  "x": 9390.7,
+  "y": 2863.9,
+  "nha": "hiephoi",
+  "dinh_trong_nha": 144
+ },
+ {
+  "asset": "SM_Tree_A",
+  "x": 9622.8,
+  "y": -122.7,
+  "nha": "nguyen",
+  "dinh_trong_nha": 768
+ },
+ {
+  "asset": "SM_Tree_A",
+  "x": 9662.4,
+  "y": -1102.3,
+  "nha": "nguyen",
+  "dinh_trong_nha": 227
+ },
+ {
+  "asset": "SM_TreeBG_A",
+  "x": 9397.6,
+  "y": 186.8,
+  "nha": "nguyen",
+  "dinh_trong_nha": 169
+ },
+ {
+  "asset": "SM_TreeBG_B",
+  "x": 2942.1,
+  "y": 9001.1,
+  "nha": "nha2",
+  "dinh_trong_nha": 48
+ },
+ {
+  "asset": "SM_TreeBG_A",
+  "x": 3535.9,
+  "y": 8734.1,
+  "nha": "nha2",
+  "dinh_trong_nha": 17
+ }
+]
