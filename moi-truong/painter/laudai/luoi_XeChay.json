@@ -1,0 +1,22 @@
+{
+ "SM_LauDai_XeChay": {
+  "tam_giac": 3100,
+  "giu": 0,
+  "dien_tich": 20.7,
+  "mat_do_nhin": 241.1,
+  "mat_do_khuat": 121.8,
+  "dt_nhin": 14.68,
+  "manh": 57,
+  "ucx": 1
+ },
+ "SM_LauDai_KhienDa": {
+  "tam_giac": 2366,
+  "giu": 0,
+  "dien_tich": 14.02,
+  "mat_do_nhin": 245.3,
+  "mat_do_khuat": 86.8,
+  "dt_nhin": 12.97,
+  "manh": 53,
+  "ucx": 1
+ }
+}

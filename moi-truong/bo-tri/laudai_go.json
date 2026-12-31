@@ -1,0 +1,102 @@
+[
+ {
+  "asset": "SM_Rubble",
+  "x": -893.0,
+  "y": -1000
+ },
+ {
+  "asset": "SM_RubbleB",
+  "x": -913.0,
+  "y": -500
+ },
+ {
+  "asset": "SM_Rubble",
+  "x": -943.0,
+  "y": 0
+ },
+ {
+  "asset": "SM_RubbleB",
+  "x": -913.0,
+  "y": 500
+ },
+ {
+  "asset": "SM_Rubble",
+  "x": -893.0,
+  "y": 1000
+ },
+ {
+  "asset": "SM_RubbleB",
+  "x": -640,
+  "y": -750.0
+ },
+ {
+  "asset": "SM_Rubble",
+  "x": -600.0,
+  "y": 0
+ },
+ {
+  "asset": "SM_RubbleB",
+  "x": -640,
+  "y": 750.0
+ },
+ {
+  "asset": "SM_WallBase",
+  "x": -550.0,
+  "y": -1400
+ },
+ {
+  "asset": "SM_WallBase",
+  "x": -550.0,
+  "y": -1000
+ },
+ {
+  "asset": "SM_WallBase",
+  "x": -550.0,
+  "y": 200
+ },
+ {
+  "asset": "SM_WallBase",
+  "x": -550.0,
+  "y": 600
+ },
+ {
+  "asset": "SM_WallBase",
+  "x": -550.0,
+  "y": 1000
+ },
+ {
+  "asset": "SM_Wall",
+  "x": -500,
+  "y": 600
+ },
+ {
+  "asset": "SM_WallB",
+  "x": -500,
+  "y": 1000
+ },
+ {
+  "asset": "SM_WallBroken",
+  "x": -500,
+  "y": -1400
+ },
+ {
+  "asset": "SM_WallBroken",
+  "x": -400,
+  "y": 600
+ },
+ {
+  "asset": "SM_WallBroken",
+  "x": -400,
+  "y": -600
+ },
+ {
+  "asset": "SM_WallBase",
+  "x": -550.0,
+  "y": -600
+ },
+ {
+  "asset": "SM_WallBase",
+  "x": -550.0,
+  "y": -200
+ }
+]

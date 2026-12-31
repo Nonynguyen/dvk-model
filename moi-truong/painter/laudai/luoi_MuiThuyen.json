@@ -1,0 +1,32 @@
+{
+ "SM_LauDai_MuiThuyen": {
+  "tam_giac": 2218,
+  "giu": 0,
+  "dien_tich": 15.07,
+  "mat_do_nhin": 293.3,
+  "mat_do_khuat": 162.3,
+  "dt_nhin": 13.97,
+  "manh": 60,
+  "ucx": 2
+ },
+ "SM_LauDai_Thang": {
+  "tam_giac": 484,
+  "giu": 0,
+  "dien_tich": 3.96,
+  "mat_do_nhin": 290.3,
+  "mat_do_khuat": 173.4,
+  "dt_nhin": 2.94,
+  "manh": 17,
+  "ucx": 0
+ },
+ "SM_LauDai_ThangGay": {
+  "tam_giac": 316,
+  "giu": 0,
+  "dien_tich": 2.02,
+  "mat_do_nhin": 289.9,
+  "mat_do_khuat": 173.7,
+  "dt_nhin": 1.51,
+  "manh": 11,
+  "ucx": 0
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "SM_LauDai_GheCao": {
+  "tam_giac": 1632,
+  "giu": 0,
+  "dien_tich": 8.85,
+  "mat_do_nhin": 330.9,
+  "mat_do_khuat": 153.6,
+  "dt_nhin": 6.31,
+  "manh": 27,
+  "ucx": 2
+ },
+ "SM_LauDai_KhungDet": {
+  "tam_giac": 5192,
+  "giu": 0,
+  "dien_tich": 5.86,
+  "mat_do_nhin": 335.7,
+  "mat_do_khuat": 184.5,
+  "dt_nhin": 5.47,
+  "manh": 106,
+  "ucx": 2
+ },
+ "SM_LauDai_BanGuong": {
+  "tam_giac": 2064,
+  "giu": 0,
+  "dien_tich": 2.43,
+  "mat_do_nhin": 333.8,
+  "mat_do_khuat": 180.6,
+  "dt_nhin": 1.73,
+  "manh": 49,
+  "ucx": 1
+ },
+ "SM_LauDai_BanCo": {
+  "tam_giac": 4088,
+  "giu": 0,
+  "dien_tich": 3.02,
+  "mat_do_nhin": 335.1,
+  "mat_do_khuat": 154.4,
+  "dt_nhin": 1.38,
+  "manh": 70,
+  "ucx": 1
+ },
+ "SM_LauDai_DanLia": {
+  "tam_giac": 886,
+  "giu": 0,
+  "dien_tich": 0.37,
+  "mat_do_nhin": 563.0,
+  "mat_do_khuat": 120.3,
+  "dt_nhin": 0.28,
+  "manh": 17,
+  "ucx": 0
+ }
+}

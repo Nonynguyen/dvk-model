@@ -1,0 +1,132 @@
+{
+ "SM_LauDai_Kiem": {
+  "tam_giac": 328,
+  "giu": 0,
+  "dien_tich": 0.1,
+  "mat_do_nhin": 392.8,
+  "mat_do_khuat": 222.7,
+  "dt_nhin": 0.06,
+  "manh": 7,
+  "ucx": 0
+ },
+ "SM_LauDai_Seax": {
+  "tam_giac": 48,
+  "giu": 0,
+  "dien_tich": 0.03,
+  "mat_do_nhin": 393.3,
+  "mat_do_khuat": 196.8,
+  "dt_nhin": 0.02,
+  "manh": 3,
+  "ucx": 0
+ },
+ "SM_LauDai_Riu": {
+  "tam_giac": 76,
+  "giu": 0,
+  "dien_tich": 0.23,
+  "mat_do_nhin": 390.9,
+  "mat_do_khuat": 163.0,
+  "dt_nhin": 0.1,
+  "manh": 3,
+  "ucx": 0
+ },
+ "SM_LauDai_Giao": {
+  "tam_giac": 100,
+  "giu": 0,
+  "dien_tich": 0.21,
+  "mat_do_nhin": 413.1,
+  "mat_do_khuat": 235.2,
+  "dt_nhin": 0.16,
+  "manh": 2,
+  "ucx": 0
+ },
+ "SM_LauDai_GiaoGay": {
+  "tam_giac": 100,
+  "giu": 0,
+  "dien_tich": 0.13,
+  "mat_do_nhin": 423.3,
+  "mat_do_khuat": 234.9,
+  "dt_nhin": 0.1,
+  "manh": 2,
+  "ucx": 0
+ },
+ "SM_LauDai_Bua": {
+  "tam_giac": 76,
+  "giu": 0,
+  "dien_tich": 0.22,
+  "mat_do_nhin": 392.8,
+  "mat_do_khuat": 233.5,
+  "dt_nhin": 0.16,
+  "manh": 2,
+  "ucx": 0
+ },
+ "SM_LauDai_XaBeng": {
+  "tam_giac": 56,
+  "giu": 0,
+  "dien_tich": 0.12,
+  "mat_do_nhin": 394.3,
+  "mat_do_khuat": null,
+  "dt_nhin": 0.12,
+  "manh": 1,
+  "ucx": 0
+ },
+ "SM_LauDai_Moc": {
+  "tam_giac": 1206,
+  "giu": 0,
+  "dien_tich": 0.4,
+  "mat_do_nhin": 399.8,
+  "mat_do_khuat": 70.7,
+  "dt_nhin": 0.4,
+  "manh": 2,
+  "ucx": 0
+ },
+ "SM_LauDai_Xo": {
+  "tam_giac": 288,
+  "giu": 0,
+  "dien_tich": 0.66,
+  "mat_do_nhin": 427.0,
+  "mat_do_khuat": null,
+  "dt_nhin": 0.66,
+  "manh": 3,
+  "ucx": 0
+ },
+ "SM_LauDai_Duoc": {
+  "tam_giac": 108,
+  "giu": 0,
+  "dien_tich": 0.15,
+  "mat_do_nhin": 401.6,
+  "mat_do_khuat": 217.6,
+  "dt_nhin": 0.13,
+  "manh": 2,
+  "ucx": 0
+ },
+ "SM_LauDai_GiaGiap": {
+  "tam_giac": 2028,
+  "giu": 0,
+  "dien_tich": 3.42,
+  "mat_do_nhin": 227.0,
+  "mat_do_khuat": 115.8,
+  "dt_nhin": 2.99,
+  "manh": 23,
+  "ucx": 1
+ },
+ "SM_LauDai_GiaKiem": {
+  "tam_giac": 2512,
+  "giu": 0,
+  "dien_tich": 6.69,
+  "mat_do_nhin": 229.3,
+  "mat_do_khuat": 137.0,
+  "dt_nhin": 5.55,
+  "manh": 57,
+  "ucx": 1
+ },
+ "SM_LauDai_TuongKhien": {
+  "tam_giac": 15906,
+  "giu": 0,
+  "dien_tich": 13.54,
+  "mat_do_nhin": 250.2,
+  "mat_do_khuat": 135.5,
+  "dt_nhin": 11.72,
+  "manh": 45,
+  "ucx": 1
+ }
+}

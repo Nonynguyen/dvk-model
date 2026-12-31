@@ -1,0 +1,22 @@
+{
+ "SM_LauDai_GiuongBa": {
+  "tam_giac": 4916,
+  "giu": 0,
+  "dien_tich": 22.7,
+  "mat_do_nhin": 373.1,
+  "mat_do_khuat": 148.1,
+  "dt_nhin": 12.4,
+  "manh": 49,
+  "ucx": 2
+ },
+ "SM_LauDai_NoiEm": {
+  "tam_giac": 1780,
+  "giu": 0,
+  "dien_tich": 4.27,
+  "mat_do_nhin": 402.8,
+  "mat_do_khuat": 157.3,
+  "dt_nhin": 2.7,
+  "manh": 28,
+  "ucx": 1
+ }
+}

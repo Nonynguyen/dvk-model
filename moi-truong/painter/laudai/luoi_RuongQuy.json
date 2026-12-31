@@ -1,0 +1,32 @@
+{
+ "SM_LauDai_HomThanh": {
+  "tam_giac": 1202,
+  "giu": 0,
+  "dien_tich": 4.61,
+  "mat_do_nhin": 457.3,
+  "mat_do_khuat": 211.0,
+  "dt_nhin": 2.15,
+  "manh": 27,
+  "ucx": 1
+ },
+ "SM_LauDai_RuongVang": {
+  "tam_giac": 1084,
+  "giu": 4942,
+  "dien_tich": 6.2,
+  "mat_do_nhin": 456.4,
+  "mat_do_khuat": 189.2,
+  "dt_nhin": 3.06,
+  "manh": 23,
+  "ucx": 1
+ },
+ "SM_LauDai_RuongDo": {
+  "tam_giac": 1084,
+  "giu": 11572,
+  "dien_tich": 6.2,
+  "mat_do_nhin": 451.4,
+  "mat_do_khuat": 162.3,
+  "dt_nhin": 2.95,
+  "manh": 23,
+  "ucx": 1
+ }
+}

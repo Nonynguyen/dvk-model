@@ -1,0 +1,22 @@
+{
+ "SM_LauDai_BanViet": {
+  "tam_giac": 2254,
+  "giu": 0,
+  "dien_tich": 6.09,
+  "mat_do_nhin": 452.3,
+  "mat_do_khuat": 231.3,
+  "dt_nhin": 3.27,
+  "manh": 46,
+  "ucx": 2
+ },
+ "SM_LauDai_BanBanDo": {
+  "tam_giac": 9996,
+  "giu": 0,
+  "dien_tich": 9.76,
+  "mat_do_nhin": 457.8,
+  "mat_do_khuat": 223.0,
+  "dt_nhin": 4.75,
+  "manh": 168,
+  "ucx": 1
+ }
+}

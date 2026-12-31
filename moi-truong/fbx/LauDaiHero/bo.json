@@ -1,0 +1,81 @@
+{
+ "NgaiGhe": [
+  "SM_NgaiVang"
+ ],
+ "NgaiLung": [
+  "SM_NgaiVang"
+ ],
+ "GiuongVua": [
+  "SM_LauDai_GiuongVua"
+ ],
+ "GiuongBa": [
+  "SM_LauDai_GiuongBa",
+  "SM_LauDai_NoiEm"
+ ],
+ "GoNho": [
+  "SM_LauDai_GheCao",
+  "SM_LauDai_KhungDet",
+  "SM_LauDai_BanGuong",
+  "SM_LauDai_BanCo",
+  "SM_LauDai_DanLia"
+ ],
+ "GoKho": [
+  "SM_LauDai_BonTam",
+  "SM_LauDai_KeThung"
+ ],
+ "KeSach": [
+  "SM_LauDai_KeSach"
+ ],
+ "BanGiay": [
+  "SM_LauDai_BanViet",
+  "SM_LauDai_BanBanDo"
+ ],
+ "BanTho": [
+  "SM_LauDai_BanTho",
+  "SM_LauDai_VongNen",
+  "SM_LauDai_VongNenRoi"
+ ],
+ "RuongQuy": [
+  "SM_LauDai_HomThanh",
+  "SM_LauDai_RuongVang",
+  "SM_LauDai_RuongDo"
+ ],
+ "MayBan": [
+  "SM_LauDai_MayDa",
+  "SM_LauDai_NoLon"
+ ],
+ "MayGay": [
+  "SM_LauDai_MayDaGay"
+ ],
+ "MuiThuyen": [
+  "SM_LauDai_MuiThuyen",
+  "SM_LauDai_Thang",
+  "SM_LauDai_ThangGay"
+ ],
+ "XeHuc": [
+  "SM_LauDai_XeHuc"
+ ],
+ "XeChay": [
+  "SM_LauDai_XeChay",
+  "SM_LauDai_KhienDa"
+ ],
+ "VuKhi": [
+  "SM_LauDai_Kiem",
+  "SM_LauDai_Seax",
+  "SM_LauDai_Riu",
+  "SM_LauDai_Giao",
+  "SM_LauDai_GiaoGay",
+  "SM_LauDai_Bua",
+  "SM_LauDai_XaBeng",
+  "SM_LauDai_Moc",
+  "SM_LauDai_Xo",
+  "SM_LauDai_Duoc",
+  "SM_LauDai_GiaGiap",
+  "SM_LauDai_GiaKiem",
+  "SM_LauDai_TuongKhien"
+ ],
+ "Cua": [
+  "SM_LauDai_CanhCua_Do",
+  "SM_LauDai_CanhCua_Treo"
+ ]
+}

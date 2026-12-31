@@ -1,0 +1,22 @@
+{
+ "SM_LauDai_MayDa": {
+  "tam_giac": 2644,
+  "giu": 0,
+  "dien_tich": 41.7,
+  "mat_do_nhin": 211.5,
+  "mat_do_khuat": 114.0,
+  "dt_nhin": 37.76,
+  "manh": 41,
+  "ucx": 2
+ },
+ "SM_LauDai_NoLon": {
+  "tam_giac": 2550,
+  "giu": 0,
+  "dien_tich": 13.36,
+  "mat_do_nhin": 207.8,
+  "mat_do_khuat": 86.8,
+  "dt_nhin": 12.01,
+  "manh": 37,
+  "ucx": 2
+ }
+}

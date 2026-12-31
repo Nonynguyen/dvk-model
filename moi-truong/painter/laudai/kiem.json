@@ -1,0 +1,1547 @@
+{
+ "SM_NgaiVang": {
+  "ten": "SM_NgaiVang",
+  "tam_giac_cu": 8048,
+  "tam_giac": 8032,
+  "dien_tich": [
+   62.858,
+   62.858
+  ],
+  "lech_hop_cm": 0.0003,
+  "lech_dinh_cm": 0.001,
+  "ucx": 5,
+  "ucx_trung": true,
+  "slot": [
+   "LdHeroNgaiGhe",
+   "LdHeroNgaiLung",
+   "LdDaNgai"
+  ],
+  "uv": [
+   0.0011,
+   0.9986
+  ],
+  "mau_tb": [
+   [
+    0.029,
+    0.107,
+    1.0,
+    0.544
+   ],
+   [
+    0.029,
+    0.108,
+    1.0,
+    0.544
+   ]
+  ],
+  "dat": true
+ },
+ "SM_LauDai_GiuongVua": {
+  "ten": "SM_LauDai_GiuongVua",
+  "tam_giac_cu": 12618,
+  "tam_giac": 12618,
+  "dien_tich": [
+   47.184,
+   47.184
+  ],
+  "lech_hop_cm": 0.0,
+  "lech_dinh_cm": 0.0007,
+  "ucx": 6,
+  "ucx_trung": true,
+  "slot": [
+   "LdHeroGiuongVua",
+   "LdVaiDo"
+  ],
+  "uv": [
+   0.0011,
+   0.994
+  ],
+  "mau_tb": [
+   [
+    0.01,
+    0.05,
+    0.845,
+    0.5
+   ],
+   [
+    0.01,
+    0.05,
+    0.845,
+    0.5
+   ]
+  ],
+  "dat": true
+ },
+ "SM_LauDai_GiuongBa": {
+  "ten": "SM_LauDai_GiuongBa",
+  "tam_giac_cu": 4916,
+  "tam_giac": 4916,
+  "dien_tich": [
+   22.701,
+   22.701
+  ],
+  "lech_hop_cm": 0.0002,
+  "lech_dinh_cm": 0.0008,
+  "ucx": 2,
+  "ucx_trung": true,
+  "slot": [
+   "LdHeroGiuongBa"
+  ],
+  "uv": [
+   0.0011,
+   0.9987
+  ],
+  "mau_tb": [
+   [
+    0.027,
+    0.053,
+    1.0,
+    0.484
+   ],
+   [
+    0.027,
+    0.053,
+    1.0,
+    0.484
+   ]
+  ],
+  "dat": true
+ },
+ "SM_LauDai_NoiEm": {
+  "ten": "SM_LauDai_NoiEm",
+  "tam_giac_cu": 1780,
+  "tam_giac": 1780,
+  "dien_tich": [
+   4.27,
+   4.27
+  ],
+  "lech_hop_cm": 0.0003,
+  "lech_dinh_cm": 0.0007,
+  "ucx": 1,
+  "ucx_trung": true,
+  "slot": [
+   "LdHeroGiuongBa"
+  ],
+  "uv": [
+   0.0011,
+   0.9981
+  ],
+  "mau_tb": [
+   [
+    0.0,
+    0.055,
+    1.0,
+    0.48
+   ],
+   [
+    0.0,
+    0.055,
+    1.0,
+    0.48
+   ]
+  ],
+  "dat": true
+ },
+ "SM_LauDai_GheCao": {
+  "ten": "SM_LauDai_GheCao",
+  "tam_giac_cu": 1632,
+  "tam_giac": 1632,
+  "dien_tich": [
+   8.85,
+   8.85
+  ],
+  "lech_hop_cm": 0.0003,
+  "lech_dinh_cm": 0.0007,
+  "ucx": 2,
+  "ucx_trung": true,
+  "slot": [
+   "LdHeroGoNho"
+  ],
+  "uv": [
+   0.0011,
+   0.9989
+  ],
+  "mau_tb": [
+   [
+    0.0,
+    0.077,
+    1.0,
+    0.514
+   ],
+   [
+    0.0,
+    0.077,
+    1.0,
+    0.514
+   ]
+  ],
+  "dat": true
+ },
+ "SM_LauDai_KhungDet": {
+  "ten": "SM_LauDai_KhungDet",
+  "tam_giac_cu": 5192,
+  "tam_giac": 5192,
+  "dien_tich": [
+   5.863,
+   5.863
+  ],
+  "lech_hop_cm": 0.0004,
+  "lech_dinh_cm": 0.0008,
+  "ucx": 2,
+  "ucx_trung": true,
+  "slot": [
+   "LdHeroGoNho"
+  ],
+  "uv": [
+   0.0011,
+   0.9983
+  ],
+  "mau_tb": [
+   [
+    0.0,
+    0.032,
+    1.0,
+    0.491
+   ],
+   [
+    0.0,
+    0.032,
+    1.0,
+    0.491
+   ]
+  ],
+  "dat": true
+ },
+ "SM_LauDai_BanGuong": {
+  "ten": "SM_LauDai_BanGuong",
+  "tam_giac_cu": 2064,
+  "tam_giac": 2064,
+  "dien_tich": [
+   2.43,
+   2.43
+  ],
+  "lech_hop_cm": 0.0,
+  "lech_dinh_cm": 0.0007,
+  "ucx": 1,
+  "ucx_trung": true,
+  "slot": [
+   "LdHeroGoNho"
+  ],
+  "uv": [
+   0.0011,
+   0.9984
+  ],
+  "mau_tb": [
+   [
+    0.0,
+    0.049,
+    1.0,
+    0.499
+   ],
+   [
+    0.0,
+    0.049,
+    1.0,
+    0.499
+   ]
+  ],
+  "dat": true
+ },
+ "SM_LauDai_BanCo": {
+  "ten": "SM_LauDai_BanCo",
+  "tam_giac_cu": 4088,
+  "tam_giac": 4088,
+  "dien_tich": [
+   3.02,
+   3.02
+  ],
+  "lech_hop_cm": 0.0002,
+  "lech_dinh_cm": 0.0008,
+  "ucx": 1,
+  "ucx_trung": true,
+  "slot": [
+   "LdHeroGoNho"
+  ],
+  "uv": [
+   0.0011,
+   0.9979
+  ],
+  "mau_tb": [
+   [
+    0.0,
+    0.05,
+    1.0,
+    0.48
+   ],
+   [
+    0.0,
+    0.05,
+    1.0,
+    0.48
+   ]
+  ],
+  "dat": true
+ },
+ "SM_LauDai_DanLia": {
+  "ten": "SM_LauDai_DanLia",
+  "tam_giac_cu": 886,
+  "tam_giac": 886,
+  "dien_tich": [
+   0.371,
+   0.371
+  ],
+  "lech_hop_cm": 0.0004,
+  "lech_dinh_cm": 0.0008,
+  "ucx": 0,
+  "ucx_trung": true,
+  "slot": [
+   "LdHeroGoNho"
+  ],
+  "uv": [
+   0.0011,
+   0.9982
+  ],
+  "mau_tb": [
+   [
+    0.0,
+    0.039,
+    1.0,
+    0.399
+   ],
+   [
+    0.0,
+    0.039,
+    1.0,
+    0.399
+   ]
+  ],
+  "dat": true
+ },
+ "SM_LauDai_BonTam": {
+  "ten": "SM_LauDai_BonTam",
+  "tam_giac_cu": 4486,
+  "tam_giac": 4456,
+  "dien_tich": [
+   13.458,
+   13.458
+  ],
+  "lech_hop_cm": 0.0004,
+  "lech_dinh_cm": 0.0008,
+  "ucx": 1,
+  "ucx_trung": true,
+  "slot": [
+   "LdHeroGoKho"
+  ],
+  "uv": [
+   0.0011,
+   0.9989
+  ],
+  "mau_tb": [
+   [
+    0.028,
+    0.12,
+    0.984,
+    0.506
+   ],
+   [
+    0.026,
+    0.118,
+    0.985,
+    0.508
+   ]
+  ],
+  "dat": true
+ },
+ "SM_LauDai_KeThung": {
+  "ten": "SM_LauDai_KeThung",
+  "tam_giac_cu": 5936,
+  "tam_giac": 5854,
+  "dien_tich": [
+   18.215,
+   18.214
+  ],
+  "lech_hop_cm": 0.0004,
+  "lech_dinh_cm": 0.0007,
+  "ucx": 2,
+  "ucx_trung": true,
+  "slot": [
+   "LdHeroGoKho"
+  ],
+  "uv": [
+   0.0011,
+   0.9986
+  ],
+  "mau_tb": [
+   [
+    0.022,
+    0.203,
+    1.0,
+    0.476
+   ],
+   [
+    0.019,
+    0.204,
+    1.0,
+    0.475
+   ]
+  ],
+  "dat": true
+ },
+ "SM_LauDai_KeSach": {
+  "ten": "SM_LauDai_KeSach",
+  "tam_giac_cu": 6528,
+  "tam_giac": 6528,
+  "dien_tich": [
+   32.43,
+   32.43
+  ],
+  "lech_hop_cm": 0.0004,
+  "lech_dinh_cm": 0.0007,
+  "ucx": 1,
+  "ucx_trung": true,
+  "slot": [
+   "LdHeroKeSach"
+  ],
+  "uv": [
+   0.0011,
+   0.9981
+  ],
+  "mau_tb": [
+   [
+    0.0,
+    0.067,
+    1.0,
+    0.479
+   ],
+   [
+    0.0,
+    0.067,
+    1.0,
+    0.479
+   ]
+  ],
+  "dat": true
+ },
+ "SM_LauDai_BanViet": {
+  "ten": "SM_LauDai_BanViet",
+  "tam_giac_cu": 2260,
+  "tam_giac": 2254,
+  "dien_tich": [
+   6.088,
+   6.088
+  ],
+  "lech_hop_cm": 0.0003,
+  "lech_dinh_cm": 0.0007,
+  "ucx": 2,
+  "ucx_trung": true,
+  "slot": [
+   "LdHeroBanGiay"
+  ],
+  "uv": [
+   0.0011,
+   0.998
+  ],
+  "mau_tb": [
+   [
+    0.0,
+    0.027,
+    0.998,
+    0.554
+   ],
+   [
+    0.0,
+    0.027,
+    0.998,
+    0.554
+   ]
+  ],
+  "dat": true
+ },
+ "SM_LauDai_BanBanDo": {
+  "ten": "SM_LauDai_BanBanDo",
+  "tam_giac_cu": 9996,
+  "tam_giac": 9996,
+  "dien_tich": [
+   9.759,
+   9.759
+  ],
+  "lech_hop_cm": 0.0004,
+  "lech_dinh_cm": 0.0008,
+  "ucx": 1,
+  "ucx_trung": true,
+  "slot": [
+   "LdHeroBanGiay"
+  ],
+  "uv": [
+   0.0011,
+   0.9984
+  ],
+  "mau_tb": [
+   [
+    0.0,
+    0.057,
+    1.0,
+    0.508
+   ],
+   [
+    0.0,
+    0.057,
+    1.0,
+    0.508
+   ]
+  ],
+  "dat": true
+ },
+ "SM_LauDai_BanTho": {
+  "ten": "SM_LauDai_BanTho",
+  "tam_giac_cu": 5288,
+  "tam_giac": 5288,
+  "dien_tich": [
+   24.738,
+   24.738
+  ],
+  "lech_hop_cm": 0.0003,
+  "lech_dinh_cm": 0.0008,
+  "ucx": 1,
+  "ucx_trung": true,
+  "slot": [
+   "LdHeroBanTho"
+  ],
+  "uv": [
+   0.0011,
+   0.9946
+  ],
+  "mau_tb": [
+   [
+    0.039,
+    0.049,
+    0.998,
+    0.55
+   ],
+   [
+    0.039,
+    0.049,
+    0.998,
+    0.55
+   ]
+  ],
+  "dat": true
+ },
+ "SM_LauDai_VongNen": {
+  "ten": "SM_LauDai_VongNen",
+  "tam_giac_cu": 8184,
+  "tam_giac": 8184,
+  "dien_tich": [
+   1.496,
+   1.496
+  ],
+  "lech_hop_cm": 0.0005,
+  "lech_dinh_cm": 0.0009,
+  "ucx": 0,
+  "ucx_trung": true,
+  "slot": [
+   "LdHeroBanTho"
+  ],
+  "uv": [
+   0.0011,
+   0.9924
+  ],
+  "mau_tb": [
+   [
+    0.0,
+    0.019,
+    0.996,
+    0.523
+   ],
+   [
+    0.0,
+    0.019,
+    0.996,
+    0.523
+   ]
+  ],
+  "dat": true
+ },
+ "SM_LauDai_VongNenRoi": {
+  "ten": "SM_LauDai_VongNenRoi",
+  "tam_giac_cu": 2628,
+  "tam_giac": 2628,
+  "dien_tich": [
+   1.173,
+   1.173
+  ],
+  "lech_hop_cm": 0.0005,
+  "lech_dinh_cm": 0.0008,
+  "ucx": 0,
+  "ucx_trung": true,
+  "slot": [
+   "LdHeroBanTho"
+  ],
+  "uv": [
+   0.0012,
+   0.9812
+  ],
+  "mau_tb": [
+   [
+    0.0,
+    0.06,
+    0.992,
+    0.546
+   ],
+   [
+    0.0,
+    0.06,
+    0.992,
+    0.546
+   ]
+  ],
+  "dat": true
+ },
+ "SM_LauDai_HomThanh": {
+  "ten": "SM_LauDai_HomThanh",
+  "tam_giac_cu": 1202,
+  "tam_giac": 1202,
+  "dien_tich": [
+   4.613,
+   4.613
+  ],
+  "lech_hop_cm": 0.0,
+  "lech_dinh_cm": 0.0007,
+  "ucx": 1,
+  "ucx_trung": true,
+  "slot": [
+   "LdHeroRuongQuy"
+  ],
+  "uv": [
+   0.0011,
+   0.9964
+  ],
+  "mau_tb": [
+   [
+    0.0,
+    0.038,
+    1.0,
+    0.49
+   ],
+   [
+    0.0,
+    0.038,
+    1.0,
+    0.49
+   ]
+  ],
+  "dat": true
+ },
+ "SM_LauDai_RuongVang": {
+  "ten": "SM_LauDai_RuongVang",
+  "tam_giac_cu": 6026,
+  "tam_giac": 6026,
+  "dien_tich": [
+   6.955,
+   6.955
+  ],
+  "lech_hop_cm": 0.0004,
+  "lech_dinh_cm": 0.0007,
+  "ucx": 1,
+  "ucx_trung": true,
+  "slot": [
+   "LdHeroRuongQuy",
+   "LdVang"
+  ],
+  "uv": [
+   0.0012,
+   0.9939
+  ],
+  "mau_tb": [
+   [
+    0.0,
+    0.101,
+    0.981,
+    0.554
+   ],
+   [
+    0.0,
+    0.101,
+    0.981,
+    0.554
+   ]
+  ],
+  "dat": true
+ },
+ "SM_LauDai_RuongDo": {
+  "ten": "SM_LauDai_RuongDo",
+  "tam_giac_cu": 12656,
+  "tam_giac": 12656,
+  "dien_tich": [
+   7.555,
+   7.555
+  ],
+  "lech_hop_cm": 0.0004,
+  "lech_dinh_cm": 0.0008,
+  "ucx": 1,
+  "ucx_trung": true,
+  "slot": [
+   "LdHeroRuongQuy",
+   "LdVang"
+  ],
+  "uv": [
+   0.0011,
+   0.9936
+  ],
+  "mau_tb": [
+   [
+    0.0,
+    0.105,
+    0.985,
+    0.578
+   ],
+   [
+    0.0,
+    0.105,
+    0.985,
+    0.578
+   ]
+  ],
+  "dat": true
+ },
+ "SM_LauDai_MayDa": {
+  "ten": "SM_LauDai_MayDa",
+  "tam_giac_cu": 2644,
+  "tam_giac": 2644,
+  "dien_tich": [
+   41.695,
+   41.696
+  ],
+  "lech_hop_cm": 0.0003,
+  "lech_dinh_cm": 0.0008,
+  "ucx": 2,
+  "ucx_trung": true,
+  "slot": [
+   "LdHeroMayBan"
+  ],
+  "uv": [
+   0.0011,
+   0.9962
+  ],
+  "mau_tb": [
+   [
+    0.046,
+    0.041,
+    1.0,
+    0.534
+   ],
+   [
+    0.046,
+    0.041,
+    1.0,
+    0.534
+   ]
+  ],
+  "dat": true
+ },
+ "SM_LauDai_NoLon": {
+  "ten": "SM_LauDai_NoLon",
+  "tam_giac_cu": 2550,
+  "tam_giac": 2550,
+  "dien_tich": [
+   13.358,
+   13.358
+  ],
+  "lech_hop_cm": 0.0005,
+  "lech_dinh_cm": 0.0007,
+  "ucx": 2,
+  "ucx_trung": true,
+  "slot": [
+   "LdHeroMayBan"
+  ],
+  "uv": [
+   0.0011,
+   0.9951
+  ],
+  "mau_tb": [
+   [
+    0.122,
+    0.108,
+    1.0,
+    0.479
+   ],
+   [
+    0.122,
+    0.108,
+    1.0,
+    0.479
+   ]
+  ],
+  "dat": true
+ },
+ "SM_LauDai_MayDaGay": {
+  "ten": "SM_LauDai_MayDaGay",
+  "tam_giac_cu": 2236,
+  "tam_giac": 2236,
+  "dien_tich": [
+   40.905,
+   40.905
+  ],
+  "lech_hop_cm": 0.0004,
+  "lech_dinh_cm": 0.0008,
+  "ucx": 2,
+  "ucx_trung": true,
+  "slot": [
+   "LdHeroMayGay"
+  ],
+  "uv": [
+   0.0011,
+   0.9975
+  ],
+  "mau_tb": [
+   [
+    0.06,
+    0.053,
+    1.0,
+    0.507
+   ],
+   [
+    0.06,
+    0.053,
+    1.0,
+    0.507
+   ]
+  ],
+  "dat": true
+ },
+ "SM_LauDai_MuiThuyen": {
+  "ten": "SM_LauDai_MuiThuyen",
+  "tam_giac_cu": 2218,
+  "tam_giac": 2218,
+  "dien_tich": [
+   15.069,
+   15.069
+  ],
+  "lech_hop_cm": 0.0004,
+  "lech_dinh_cm": 0.0008,
+  "ucx": 2,
+  "ucx_trung": true,
+  "slot": [
+   "LdHeroMuiThuyen"
+  ],
+  "uv": [
+   0.0011,
+   0.9987
+  ],
+  "mau_tb": [
+   [
+    0.053,
+    0.129,
+    1.0,
+    0.43
+   ],
+   [
+    0.053,
+    0.129,
+    1.0,
+    0.43
+   ]
+  ],
+  "dat": true
+ },
+ "SM_LauDai_Thang": {
+  "ten": "SM_LauDai_Thang",
+  "tam_giac_cu": 484,
+  "tam_giac": 484,
+  "dien_tich": [
+   3.962,
+   3.963
+  ],
+  "lech_hop_cm": 0.0003,
+  "lech_dinh_cm": 0.0007,
+  "ucx": 0,
+  "ucx_trung": true,
+  "slot": [
+   "LdHeroMuiThuyen"
+  ],
+  "uv": [
+   0.0011,
+   0.9989
+  ],
+  "mau_tb": [
+   [
+    0.15,
+    0.05,
+    1.0,
+    0.409
+   ],
+   [
+    0.15,
+    0.05,
+    1.0,
+    0.409
+   ]
+  ],
+  "dat": true
+ },
+ "SM_LauDai_ThangGay": {
+  "ten": "SM_LauDai_ThangGay",
+  "tam_giac_cu": 316,
+  "tam_giac": 316,
+  "dien_tich": [
+   2.024,
+   2.024
+  ],
+  "lech_hop_cm": 0.0005,
+  "lech_dinh_cm": 0.0006,
+  "ucx": 0,
+  "ucx_trung": true,
+  "slot": [
+   "LdHeroMuiThuyen"
+  ],
+  "uv": [
+   0.0011,
+   0.9956
+  ],
+  "mau_tb": [
+   [
+    0.15,
+    0.05,
+    1.0,
+    0.474
+   ],
+   [
+    0.15,
+    0.05,
+    1.0,
+    0.474
+   ]
+  ],
+  "dat": true
+ },
+ "SM_LauDai_XeHuc": {
+  "ten": "SM_LauDai_XeHuc",
+  "tam_giac_cu": 7892,
+  "tam_giac": 7892,
+  "dien_tich": [
+   88.006,
+   88.006
+  ],
+  "lech_hop_cm": 0.0003,
+  "lech_dinh_cm": 0.0007,
+  "ucx": 3,
+  "ucx_trung": true,
+  "slot": [
+   "LdHeroXeHuc"
+  ],
+  "uv": [
+   0.0011,
+   0.9934
+  ],
+  "mau_tb": [
+   [
+    0.112,
+    0.308,
+    1.0,
+    0.49
+   ],
+   [
+    0.112,
+    0.308,
+    1.0,
+    0.49
+   ]
+  ],
+  "dat": true
+ },
+ "SM_LauDai_XeChay": {
+  "ten": "SM_LauDai_XeChay",
+  "tam_giac_cu": 3100,
+  "tam_giac": 3100,
+  "dien_tich": [
+   20.696,
+   20.696
+  ],
+  "lech_hop_cm": 0.0004,
+  "lech_dinh_cm": 0.0008,
+  "ucx": 1,
+  "ucx_trung": true,
+  "slot": [
+   "LdHeroXeChay"
+  ],
+  "uv": [
+   0.0011,
+   0.9989
+  ],
+  "mau_tb": [
+   [
+    0.137,
+    0.833,
+    1.0,
+    0.481
+   ],
+   [
+    0.137,
+    0.833,
+    1.0,
+    0.481
+   ]
+  ],
+  "dat": true
+ },
+ "SM_LauDai_KhienDa": {
+  "ten": "SM_LauDai_KhienDa",
+  "tam_giac_cu": 2366,
+  "tam_giac": 2366,
+  "dien_tich": [
+   14.023,
+   14.023
+  ],
+  "lech_hop_cm": 0.0001,
+  "lech_dinh_cm": 0.0007,
+  "ucx": 1,
+  "ucx_trung": true,
+  "slot": [
+   "LdHeroXeChay"
+  ],
+  "uv": [
+   0.0011,
+   0.9989
+  ],
+  "mau_tb": [
+   [
+    0.13,
+    0.156,
+    1.0,
+    0.504
+   ],
+   [
+    0.13,
+    0.156,
+    1.0,
+    0.504
+   ]
+  ],
+  "dat": true
+ },
+ "SM_LauDai_Kiem": {
+  "ten": "SM_LauDai_Kiem",
+  "tam_giac_cu": 328,
+  "tam_giac": 328,
+  "dien_tich": [
+   0.103,
+   0.103
+  ],
+  "lech_hop_cm": 0.0005,
+  "lech_dinh_cm": 0.0007,
+  "ucx": 0,
+  "ucx_trung": true,
+  "slot": [
+   "LdHeroVuKhi"
+  ],
+  "uv": [
+   0.0011,
+   0.9888
+  ],
+  "mau_tb": [
+   [
+    0.0,
+    0.022,
+    1.0,
+    0.544
+   ],
+   [
+    0.0,
+    0.022,
+    1.0,
+    0.544
+   ]
+  ],
+  "dat": true
+ },
+ "SM_LauDai_Seax": {
+  "ten": "SM_LauDai_Seax",
+  "tam_giac_cu": 48,
+  "tam_giac": 48,
+  "dien_tich": [
+   0.031,
+   0.031
+  ],
+  "lech_hop_cm": 0.0001,
+  "lech_dinh_cm": 0.0005,
+  "ucx": 0,
+  "ucx_trung": true,
+  "slot": [
+   "LdHeroVuKhi"
+  ],
+  "uv": [
+   0.1006,
+   0.9779
+  ],
+  "mau_tb": [
+   [
+    0.0,
+    0.083,
+    1.0,
+    0.714
+   ],
+   [
+    0.0,
+    0.083,
+    1.0,
+    0.714
+   ]
+  ],
+  "dat": true
+ },
+ "SM_LauDai_Riu": {
+  "ten": "SM_LauDai_Riu",
+  "tam_giac_cu": 76,
+  "tam_giac": 76,
+  "dien_tich": [
+   0.23,
+   0.23
+  ],
+  "lech_hop_cm": 0.0005,
+  "lech_dinh_cm": 0.0006,
+  "ucx": 0,
+  "ucx_trung": true,
+  "slot": [
+   "LdHeroVuKhi"
+  ],
+  "uv": [
+   0.0092,
+   0.9988
+  ],
+  "mau_tb": [
+   [
+    0.0,
+    0.126,
+    1.0,
+    0.796
+   ],
+   [
+    0.0,
+    0.126,
+    1.0,
+    0.796
+   ]
+  ],
+  "dat": true
+ },
+ "SM_LauDai_Giao": {
+  "ten": "SM_LauDai_Giao",
+  "tam_giac_cu": 100,
+  "tam_giac": 100,
+  "dien_tich": [
+   0.208,
+   0.208
+  ],
+  "lech_hop_cm": 0.0001,
+  "lech_dinh_cm": 0.0007,
+  "ucx": 0,
+  "ucx_trung": true,
+  "slot": [
+   "LdHeroVuKhi"
+  ],
+  "uv": [
+   0.0011,
+   0.9988
+  ],
+  "mau_tb": [
+   [
+    0.0,
+    0.194,
+    1.0,
+    0.433
+   ],
+   [
+    0.0,
+    0.194,
+    1.0,
+    0.433
+   ]
+  ],
+  "dat": true
+ },
+ "SM_LauDai_GiaoGay": {
+  "ten": "SM_LauDai_GiaoGay",
+  "tam_giac_cu": 100,
+  "tam_giac": 100,
+  "dien_tich": [
+   0.132,
+   0.132
+  ],
+  "lech_hop_cm": 0.0001,
+  "lech_dinh_cm": 0.0007,
+  "ucx": 0,
+  "ucx_trung": true,
+  "slot": [
+   "LdHeroVuKhi"
+  ],
+  "uv": [
+   0.0159,
+   0.9988
+  ],
+  "mau_tb": [
+   [
+    0.0,
+    0.194,
+    1.0,
+    0.494
+   ],
+   [
+    0.0,
+    0.194,
+    1.0,
+    0.494
+   ]
+  ],
+  "dat": true
+ },
+ "SM_LauDai_Bua": {
+  "ten": "SM_LauDai_Bua",
+  "tam_giac_cu": 76,
+  "tam_giac": 76,
+  "dien_tich": [
+   0.22,
+   0.22
+  ],
+  "lech_hop_cm": 0.0,
+  "lech_dinh_cm": 0.0003,
+  "ucx": 0,
+  "ucx_trung": true,
+  "slot": [
+   "LdHeroVuKhi"
+  ],
+  "uv": [
+   0.0314,
+   0.9884
+  ],
+  "mau_tb": [
+   [
+    0.0,
+    0.116,
+    1.0,
+    0.492
+   ],
+   [
+    0.0,
+    0.116,
+    1.0,
+    0.492
+   ]
+  ],
+  "dat": true
+ },
+ "SM_LauDai_XaBeng": {
+  "ten": "SM_LauDai_XaBeng",
+  "tam_giac_cu": 56,
+  "tam_giac": 56,
+  "dien_tich": [
+   0.121,
+   0.121
+  ],
+  "lech_hop_cm": 0.0005,
+  "lech_dinh_cm": 0.0007,
+  "ucx": 0,
+  "ucx_trung": true,
+  "slot": [
+   "LdHeroVuKhi"
+  ],
+  "uv": [
+   0.0159,
+   0.8706
+  ],
+  "mau_tb": [
+   [
+    0.0,
+    0.3,
+    1.0,
+    0.5
+   ],
+   [
+    0.0,
+    0.3,
+    1.0,
+    0.5
+   ]
+  ],
+  "dat": true
+ },
+ "SM_LauDai_Moc": {
+  "ten": "SM_LauDai_Moc",
+  "tam_giac_cu": 1206,
+  "tam_giac": 1206,
+  "dien_tich": [
+   0.402,
+   0.402
+  ],
+  "lech_hop_cm": 0.0005,
+  "lech_dinh_cm": 0.0008,
+  "ucx": 0,
+  "ucx_trung": true,
+  "slot": [
+   "LdHeroVuKhi"
+  ],
+  "uv": [
+   0.0011,
+   0.9989
+  ],
+  "mau_tb": [
+   [
+    0.0,
+    0.031,
+    1.0,
+    0.5
+   ],
+   [
+    0.0,
+    0.031,
+    1.0,
+    0.5
+   ]
+  ],
+  "dat": true
+ },
+ "SM_LauDai_Xo": {
+  "ten": "SM_LauDai_Xo",
+  "tam_giac_cu": 288,
+  "tam_giac": 288,
+  "dien_tich": [
+   0.665,
+   0.665
+  ],
+  "lech_hop_cm": 0.0004,
+  "lech_dinh_cm": 0.0008,
+  "ucx": 0,
+  "ucx_trung": true,
+  "slot": [
+   "LdHeroVuKhi"
+  ],
+  "uv": [
+   0.1559,
+   0.5749
+  ],
+  "mau_tb": [
+   [
+    0.0,
+    0.15,
+    1.0,
+    0.454
+   ],
+   [
+    0.0,
+    0.15,
+    1.0,
+    0.454
+   ]
+  ],
+  "dat": true
+ },
+ "SM_LauDai_Duoc": {
+  "ten": "SM_LauDai_Duoc",
+  "tam_giac_cu": 108,
+  "tam_giac": 108,
+  "dien_tich": [
+   0.154,
+   0.154
+  ],
+  "lech_hop_cm": 0.0004,
+  "lech_dinh_cm": 0.0007,
+  "ucx": 0,
+  "ucx_trung": true,
+  "slot": [
+   "LdHeroVuKhi"
+  ],
+  "uv": [
+   0.0011,
+   0.9318
+  ],
+  "mau_tb": [
+   [
+    0.0,
+    0.819,
+    1.0,
+    0.629
+   ],
+   [
+    0.0,
+    0.819,
+    1.0,
+    0.629
+   ]
+  ],
+  "dat": true
+ },
+ "SM_LauDai_GiaGiap": {
+  "ten": "SM_LauDai_GiaGiap",
+  "tam_giac_cu": 2028,
+  "tam_giac": 2028,
+  "dien_tich": [
+   3.425,
+   3.425
+  ],
+  "lech_hop_cm": 0.0002,
+  "lech_dinh_cm": 0.0008,
+  "ucx": 1,
+  "ucx_trung": true,
+  "slot": [
+   "LdHeroVuKhi"
+  ],
+  "uv": [
+   0.0011,
+   0.9989
+  ],
+  "mau_tb": [
+   [
+    0.0,
+    0.079,
+    1.0,
+    0.541
+   ],
+   [
+    0.0,
+    0.079,
+    1.0,
+    0.541
+   ]
+  ],
+  "dat": true
+ },
+ "SM_LauDai_GiaKiem": {
+  "ten": "SM_LauDai_GiaKiem",
+  "tam_giac_cu": 2512,
+  "tam_giac": 2512,
+  "dien_tich": [
+   6.686,
+   6.686
+  ],
+  "lech_hop_cm": 0.0002,
+  "lech_dinh_cm": 0.0007,
+  "ucx": 1,
+  "ucx_trung": true,
+  "slot": [
+   "LdHeroVuKhi"
+  ],
+  "uv": [
+   0.0011,
+   0.9989
+  ],
+  "mau_tb": [
+   [
+    0.0,
+    0.023,
+    1.0,
+    0.533
+   ],
+   [
+    0.0,
+    0.023,
+    1.0,
+    0.533
+   ]
+  ],
+  "dat": true
+ },
+ "SM_LauDai_TuongKhien": {
+  "ten": "SM_LauDai_TuongKhien",
+  "tam_giac_cu": 16626,
+  "tam_giac": 15906,
+  "dien_tich": [
+   13.539,
+   13.539
+  ],
+  "lech_hop_cm": 0.0001,
+  "lech_dinh_cm": 0.0008,
+  "ucx": 1,
+  "ucx_trung": true,
+  "slot": [
+   "LdHeroVuKhi"
+  ],
+  "uv": [
+   0.0011,
+   0.9976
+  ],
+  "mau_tb": [
+   [
+    0.044,
+    0.116,
+    1.0,
+    0.565
+   ],
+   [
+    0.043,
+    0.115,
+    1.0,
+    0.564
+   ]
+  ],
+  "dat": true
+ },
+ "SM_LauDai_CanhCua_Do": {
+  "ten": "SM_LauDai_CanhCua_Do",
+  "tam_giac_cu": 1420,
+  "tam_giac": 1420,
+  "dien_tich": [
+   21.374,
+   21.374
+  ],
+  "lech_hop_cm": 0.0001,
+  "lech_dinh_cm": 0.0005,
+  "ucx": 1,
+  "ucx_trung": true,
+  "slot": [
+   "LdHeroCua"
+  ],
+  "uv": [
+   0.0011,
+   0.9879
+  ],
+  "mau_tb": [
+   [
+    0.0,
+    0.363,
+    1.0,
+    0.512
+   ],
+   [
+    0.0,
+    0.363,
+    1.0,
+    0.512
+   ]
+  ],
+  "dat": true
+ },
+ "SM_LauDai_CanhCua_Treo": {
+  "ten": "SM_LauDai_CanhCua_Treo",
+  "tam_giac_cu": 1420,
+  "tam_giac": 1420,
+  "dien_tich": [
+   21.628,
+   21.628
+  ],
+  "lech_hop_cm": 0.0003,
+  "lech_dinh_cm": 0.0005,
+  "ucx": 1,
+  "ucx_trung": true,
+  "slot": [
+   "LdHeroCua"
+  ],
+  "uv": [
+   0.0011,
+   0.9877
+  ],
+  "mau_tb": [
+   [
+    0.0,
+    0.363,
+    1.0,
+    0.538
+   ],
+   [
+    0.0,
+    0.363,
+    1.0,
+    0.538
+   ]
+  ],
+  "dat": true
+ }
+}
