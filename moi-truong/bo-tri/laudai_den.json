@@ -1,0 +1,1184 @@
+{
+ "den": [
+  {
+   "ten": "Den_RoiNgai",
+   "vt": [
+    2290.0,
+    -30.0,
+    3775.0
+   ],
+   "mau": [
+    0.9,
+    0.95,
+    1.0
+   ],
+   "cd": 1700.0,
+   "bk": 34.0,
+   "bong": true,
+   "tan": 50.0,
+   "nhan": "DVKSangTroi",
+   "k": {
+    "inner_cone_angle": 3.5,
+    "outer_cone_angle": 7.5,
+    "source_radius": 25.0
+   },
+   "huong": [
+    -85.19596086017823,
+    9.211026540816666
+   ]
+  },
+  {
+   "ten": "Den_NguaNgai",
+   "vt": [
+    2360.0,
+    0.0,
+    1865.0
+   ],
+   "mau": [
+    0.9,
+    0.95,
+    1.0
+   ],
+   "cd": 7.0,
+   "bk": 13.0,
+   "bong": false,
+   "tan": 0.3,
+   "nhan": "DVKSangTroi",
+   "k": {}
+  },
+  {
+   "ten": "Den_Sanh_0",
+   "vt": [
+    300.0,
+    0.0,
+    2065.0
+   ],
+   "mau": [
+    0.76,
+    0.87,
+    1.0
+   ],
+   "cd": 6.0,
+   "bk": 15.0,
+   "bong": false,
+   "tan": 0.15,
+   "nhan": "DVKSangTroi",
+   "k": {
+    "source_radius": 120.0,
+    "specular_scale": 0.15
+   }
+  },
+  {
+   "ten": "Den_Sanh_1",
+   "vt": [
+    950.0,
+    0.0,
+    2165.0
+   ],
+   "mau": [
+    0.76,
+    0.87,
+    1.0
+   ],
+   "cd": 6.0,
+   "bk": 15.0,
+   "bong": false,
+   "tan": 0.15,
+   "nhan": "DVKSangTroi",
+   "k": {
+    "source_radius": 120.0,
+    "specular_scale": 0.15
+   }
+  },
+  {
+   "ten": "Den_Sanh_2",
+   "vt": [
+    1600.0,
+    0.0,
+    2165.0
+   ],
+   "mau": [
+    0.76,
+    0.87,
+    1.0
+   ],
+   "cd": 6.0,
+   "bk": 15.0,
+   "bong": false,
+   "tan": 0.15,
+   "nhan": "DVKSangTroi",
+   "k": {
+    "source_radius": 120.0,
+    "specular_scale": 0.15
+   }
+  },
+  {
+   "ten": "Den_Nen_an_0",
+   "vt": [
+    1200.0,
+    -1500.0,
+    1555.0
+   ],
+   "mau": [
+    0.76,
+    0.87,
+    1.0
+   ],
+   "cd": 4.12,
+   "bk": 12.90348790056394,
+   "bong": false,
+   "tan": 0.1,
+   "nhan": "DVKSangTroi",
+   "k": {
+    "source_radius": 80.0,
+    "specular_scale": 0.1
+   }
+  },
+  {
+   "ten": "Den_Nen_bep_0",
+   "vt": [
+    2200.0,
+    -1500.0,
+    1555.0
+   ],
+   "mau": [
+    0.76,
+    0.87,
+    1.0
+   ],
+   "cd": 4.12,
+   "bk": 12.90348790056394,
+   "bong": false,
+   "tan": 0.1,
+   "nhan": "DVKSangTroi",
+   "k": {
+    "source_radius": 80.0,
+    "specular_scale": 0.1
+   }
+  },
+  {
+   "ten": "Den_Nen_gac_0",
+   "vt": [
+    300.0,
+    -1700.0,
+    1555.0
+   ],
+   "mau": [
+    0.76,
+    0.87,
+    1.0
+   ],
+   "cd": 3.04,
+   "bk": 9.604686356149273,
+   "bong": false,
+   "tan": 0.1,
+   "nhan": "DVKSangTroi",
+   "k": {
+    "source_radius": 80.0,
+    "specular_scale": 0.1
+   }
+  },
+  {
+   "ten": "Den_Nen_hd_0",
+   "vt": [
+    300.0,
+    1700.0,
+    1555.0
+   ],
+   "mau": [
+    0.76,
+    0.87,
+    1.0
+   ],
+   "cd": 3.04,
+   "bk": 9.604686356149273,
+   "bong": false,
+   "tan": 0.1,
+   "nhan": "DVKSangTroi",
+   "k": {
+    "source_radius": 80.0,
+    "specular_scale": 0.1
+   }
+  },
+  {
+   "ten": "Den_Nen_ng_0",
+   "vt": [
+    1200.0,
+    1500.0,
+    1555.0
+   ],
+   "mau": [
+    0.76,
+    0.87,
+    1.0
+   ],
+   "cd": 4.12,
+   "bk": 12.90348790056394,
+   "bong": false,
+   "tan": 0.1,
+   "nhan": "DVKSangTroi",
+   "k": {
+    "source_radius": 80.0,
+    "specular_scale": 0.1
+   }
+  },
+  {
+   "ten": "Den_Nen_thu_0",
+   "vt": [
+    2200.0,
+    1500.0,
+    1555.0
+   ],
+   "mau": [
+    0.76,
+    0.87,
+    1.0
+   ],
+   "cd": 4.12,
+   "bk": 12.90348790056394,
+   "bong": false,
+   "tan": 0.1,
+   "nhan": "DVKSangTroi",
+   "k": {
+    "source_radius": 80.0,
+    "specular_scale": 0.1
+   }
+  },
+  {
+   "ten": "Den_Nen_tt_0",
+   "vt": [
+    300.0,
+    -1000.0,
+    1555.0
+   ],
+   "mau": [
+    0.76,
+    0.87,
+    1.0
+   ],
+   "cd": 2.176,
+   "bk": 7.0,
+   "bong": false,
+   "tan": 0.1,
+   "nhan": "DVKSangTroi",
+   "k": {
+    "source_radius": 80.0,
+    "specular_scale": 0.1
+   }
+  },
+  {
+   "ten": "Den_Nen_tt_1",
+   "vt": [
+    300.0,
+    -1000.0,
+    2035.0
+   ],
+   "mau": [
+    0.76,
+    0.87,
+    1.0
+   ],
+   "cd": 2.176,
+   "bk": 7.0,
+   "bong": false,
+   "tan": 0.1,
+   "nhan": "DVKSangTroi",
+   "k": {
+    "source_radius": 80.0,
+    "specular_scale": 0.1
+   }
+  },
+  {
+   "ten": "Den_Nen_tt_2",
+   "vt": [
+    300.0,
+    -1000.0,
+    2515.0
+   ],
+   "mau": [
+    0.76,
+    0.87,
+    1.0
+   ],
+   "cd": 2.176,
+   "bk": 7.0,
+   "bong": false,
+   "tan": 0.1,
+   "nhan": "DVKSangTroi",
+   "k": {
+    "source_radius": 80.0,
+    "specular_scale": 0.1
+   }
+  },
+  {
+   "ten": "Den_Nen_tt_3",
+   "vt": [
+    300.0,
+    -1000.0,
+    2995.0
+   ],
+   "mau": [
+    0.76,
+    0.87,
+    1.0
+   ],
+   "cd": 2.176,
+   "bk": 7.0,
+   "bong": false,
+   "tan": 0.1,
+   "nhan": "DVKSangTroi",
+   "k": {
+    "source_radius": 80.0,
+    "specular_scale": 0.1
+   }
+  },
+  {
+   "ten": "Den_Nen_tt_4",
+   "vt": [
+    300.0,
+    -1000.0,
+    3475.0
+   ],
+   "mau": [
+    0.76,
+    0.87,
+    1.0
+   ],
+   "cd": 2.176,
+   "bk": 7.0,
+   "bong": false,
+   "tan": 0.1,
+   "nhan": "DVKSangTroi",
+   "k": {
+    "source_radius": 80.0,
+    "specular_scale": 0.1
+   }
+  },
+  {
+   "ten": "Den_Nen_tt_5",
+   "vt": [
+    300.0,
+    -1000.0,
+    3955.0
+   ],
+   "mau": [
+    0.76,
+    0.87,
+    1.0
+   ],
+   "cd": 2.176,
+   "bk": 7.0,
+   "bong": false,
+   "tan": 0.1,
+   "nhan": "DVKSangTroi",
+   "k": {
+    "source_radius": 80.0,
+    "specular_scale": 0.1
+   }
+  },
+  {
+   "ten": "Den_Nen_td_0",
+   "vt": [
+    300.0,
+    1000.0,
+    1555.0
+   ],
+   "mau": [
+    0.76,
+    0.87,
+    1.0
+   ],
+   "cd": 2.176,
+   "bk": 7.0,
+   "bong": false,
+   "tan": 0.1,
+   "nhan": "DVKSangTroi",
+   "k": {
+    "source_radius": 80.0,
+    "specular_scale": 0.1
+   }
+  },
+  {
+   "ten": "Den_Nen_td_1",
+   "vt": [
+    300.0,
+    1000.0,
+    2035.0
+   ],
+   "mau": [
+    0.76,
+    0.87,
+    1.0
+   ],
+   "cd": 2.176,
+   "bk": 7.0,
+   "bong": false,
+   "tan": 0.1,
+   "nhan": "DVKSangTroi",
+   "k": {
+    "source_radius": 80.0,
+    "specular_scale": 0.1
+   }
+  },
+  {
+   "ten": "Den_Nen_td_2",
+   "vt": [
+    300.0,
+    1000.0,
+    2515.0
+   ],
+   "mau": [
+    0.76,
+    0.87,
+    1.0
+   ],
+   "cd": 2.176,
+   "bk": 7.0,
+   "bong": false,
+   "tan": 0.1,
+   "nhan": "DVKSangTroi",
+   "k": {
+    "source_radius": 80.0,
+    "specular_scale": 0.1
+   }
+  },
+  {
+   "ten": "Den_Nen_hau_1",
+   "vt": [
+    300.0,
+    -1700.0,
+    2035.0
+   ],
+   "mau": [
+    0.76,
+    0.87,
+    1.0
+   ],
+   "cd": 3.04,
+   "bk": 9.604686356149273,
+   "bong": false,
+   "tan": 0.1,
+   "nhan": "DVKSangTroi",
+   "k": {
+    "source_radius": 80.0,
+    "specular_scale": 0.1
+   }
+  },
+  {
+   "ten": "Den_Nen_vua_1",
+   "vt": [
+    1200.0,
+    -1500.0,
+    2035.0
+   ],
+   "mau": [
+    0.76,
+    0.87,
+    1.0
+   ],
+   "cd": 4.12,
+   "bk": 12.90348790056394,
+   "bong": false,
+   "tan": 0.1,
+   "nhan": "DVKSangTroi",
+   "k": {
+    "source_radius": 80.0,
+    "specular_scale": 0.1
+   }
+  },
+  {
+   "ten": "Den_Nen_canh_1",
+   "vt": [
+    2200.0,
+    -1500.0,
+    2035.0
+   ],
+   "mau": [
+    0.76,
+    0.87,
+    1.0
+   ],
+   "cd": 4.12,
+   "bk": 12.90348790056394,
+   "bong": false,
+   "tan": 0.1,
+   "nhan": "DVKSangTroi",
+   "k": {
+    "source_radius": 80.0,
+    "specular_scale": 0.1
+   }
+  },
+  {
+   "ten": "Den_Nen_canh_2",
+   "vt": [
+    2200.0,
+    -1500.0,
+    2515.0
+   ],
+   "mau": [
+    0.76,
+    0.87,
+    1.0
+   ],
+   "cd": 4.12,
+   "bk": 12.90348790056394,
+   "bong": false,
+   "tan": 0.1,
+   "nhan": "DVKSangTroi",
+   "k": {
+    "source_radius": 80.0,
+    "specular_scale": 0.1
+   }
+  },
+  {
+   "ten": "Den_Nen_tam_1",
+   "vt": [
+    300.0,
+    1700.0,
+    2035.0
+   ],
+   "mau": [
+    0.76,
+    0.87,
+    1.0
+   ],
+   "cd": 3.04,
+   "bk": 9.604686356149273,
+   "bong": false,
+   "tan": 0.1,
+   "nhan": "DVKSangTroi",
+   "k": {
+    "source_radius": 80.0,
+    "specular_scale": 0.1
+   }
+  },
+  {
+   "ten": "Den_Nen_hh_1",
+   "vt": [
+    1200.0,
+    1500.0,
+    2035.0
+   ],
+   "mau": [
+    0.76,
+    0.87,
+    1.0
+   ],
+   "cd": 4.12,
+   "bk": 12.90348790056394,
+   "bong": false,
+   "tan": 0.1,
+   "nhan": "DVKSangTroi",
+   "k": {
+    "source_radius": 80.0,
+    "specular_scale": 0.1
+   }
+  },
+  {
+   "ten": "Den_Nen_con_1",
+   "vt": [
+    2200.0,
+    1500.0,
+    2035.0
+   ],
+   "mau": [
+    0.76,
+    0.87,
+    1.0
+   ],
+   "cd": 4.12,
+   "bk": 12.90348790056394,
+   "bong": false,
+   "tan": 0.1,
+   "nhan": "DVKSangTroi",
+   "k": {
+    "source_radius": 80.0,
+    "specular_scale": 0.1
+   }
+  },
+  {
+   "ten": "Den_Nen_giap_2",
+   "vt": [
+    1200.0,
+    -1500.0,
+    2515.0
+   ],
+   "mau": [
+    0.76,
+    0.87,
+    1.0
+   ],
+   "cd": 4.12,
+   "bk": 12.90348790056394,
+   "bong": false,
+   "tan": 0.1,
+   "nhan": "DVKSangTroi",
+   "k": {
+    "source_radius": 80.0,
+    "specular_scale": 0.1
+   }
+  },
+  {
+   "ten": "Den_Nen_bau_2",
+   "vt": [
+    1700.0,
+    1500.0,
+    2515.0
+   ],
+   "mau": [
+    0.76,
+    0.87,
+    1.0
+   ],
+   "cd": 6.640000000000001,
+   "bk": 18.30983342360055,
+   "bong": false,
+   "tan": 0.1,
+   "nhan": "DVKSangTroi",
+   "k": {
+    "source_radius": 80.0,
+    "specular_scale": 0.1
+   }
+  },
+  {
+   "ten": "Den_Nen_sum_3",
+   "vt": [
+    600.0,
+    0.0,
+    2995.0
+   ],
+   "mau": [
+    0.76,
+    0.87,
+    1.0
+   ],
+   "cd": 5.632,
+   "bk": 15.945218719101975,
+   "bong": false,
+   "tan": 0.1,
+   "nhan": "DVKSangTroi",
+   "k": {
+    "source_radius": 80.0,
+    "specular_scale": 0.1
+   }
+  },
+  {
+   "ten": "Den_Nen_chi_3",
+   "vt": [
+    2000.0,
+    0.0,
+    2995.0
+   ],
+   "mau": [
+    0.76,
+    0.87,
+    1.0
+   ],
+   "cd": 5.632,
+   "bk": 15.945218719101975,
+   "bong": false,
+   "tan": 0.1,
+   "nhan": "DVKSangTroi",
+   "k": {
+    "source_radius": 80.0,
+    "specular_scale": 0.1
+   }
+  },
+  {
+   "ten": "Den_Nen_cung_4",
+   "vt": [
+    1300.0,
+    0.0,
+    3475.0
+   ],
+   "mau": [
+    0.76,
+    0.87,
+    1.0
+   ],
+   "cd": 9.664,
+   "bk": 24.186773244895647,
+   "bong": false,
+   "tan": 0.1,
+   "nhan": "DVKSangTroi",
+   "k": {
+    "source_radius": 80.0,
+    "specular_scale": 0.1
+   }
+  },
+  {
+   "ten": "Den_Lua_ngai_0",
+   "vt": [
+    120.0,
+    -420.0,
+    1335.0
+   ],
+   "mau": [
+    1.0,
+    0.64,
+    0.33
+   ],
+   "cd": 16.12,
+   "bk": 11.0,
+   "bong": true,
+   "tan": 0.5,
+   "nhan": "DVKLua",
+   "k": {
+    "source_radius": 8.0
+   }
+  },
+  {
+   "ten": "Den_Lua_ngai_1",
+   "vt": [
+    790.0,
+    560.0,
+    1335.0
+   ],
+   "mau": [
+    1.0,
+    0.64,
+    0.33
+   ],
+   "cd": 16.12,
+   "bk": 11.0,
+   "bong": true,
+   "tan": 0.5,
+   "nhan": "DVKLua",
+   "k": {
+    "source_radius": 8.0
+   }
+  },
+  {
+   "ten": "Den_Lua_ngai_2",
+   "vt": [
+    1860.0,
+    -590.0,
+    1385.0
+   ],
+   "mau": [
+    1.0,
+    0.64,
+    0.33
+   ],
+   "cd": 13.64,
+   "bk": 10.0,
+   "bong": false,
+   "tan": 0.5,
+   "nhan": "DVKLua",
+   "k": {
+    "source_radius": 8.0
+   }
+  },
+  {
+   "ten": "Den_Lua_ngai_3",
+   "vt": [
+    2260.0,
+    490.0,
+    1560.0
+   ],
+   "mau": [
+    1.0,
+    0.64,
+    0.33
+   ],
+   "cd": 13.64,
+   "bk": 10.0,
+   "bong": false,
+   "tan": 0.5,
+   "nhan": "DVKLua",
+   "k": {
+    "source_radius": 8.0
+   }
+  },
+  {
+   "ten": "Den_Lua_an_0",
+   "vt": [
+    1200.0,
+    -1500.0,
+    1355.0
+   ],
+   "mau": [
+    1.0,
+    0.64,
+    0.33
+   ],
+   "cd": 12.4,
+   "bk": 10.0,
+   "bong": false,
+   "tan": 0.5,
+   "nhan": "DVKLua",
+   "k": {
+    "source_radius": 8.0
+   }
+  },
+  {
+   "ten": "Den_Lua_an_1",
+   "vt": [
+    840.0,
+    -2060.0,
+    1335.0
+   ],
+   "mau": [
+    1.0,
+    0.64,
+    0.33
+   ],
+   "cd": 8.68,
+   "bk": 8.0,
+   "bong": false,
+   "tan": 0.5,
+   "nhan": "DVKLua",
+   "k": {
+    "source_radius": 8.0
+   }
+  },
+  {
+   "ten": "Den_Lua_bep_0",
+   "vt": [
+    2200.0,
+    -2060.0,
+    1315.0
+   ],
+   "mau": [
+    1.0,
+    0.64,
+    0.33
+   ],
+   "cd": 16.12,
+   "bk": 10.0,
+   "bong": false,
+   "tan": 0.5,
+   "nhan": "DVKLua",
+   "k": {
+    "source_radius": 8.0
+   }
+  },
+  {
+   "ten": "Den_Lua_gac_0",
+   "vt": [
+    560.0,
+    -1700.0,
+    1345.0
+   ],
+   "mau": [
+    1.0,
+    0.64,
+    0.33
+   ],
+   "cd": 8.68,
+   "bk": 8.0,
+   "bong": false,
+   "tan": 0.5,
+   "nhan": "DVKLua",
+   "k": {
+    "source_radius": 8.0
+   }
+  },
+  {
+   "ten": "Den_Lua_hd_0",
+   "vt": [
+    300.0,
+    1700.0,
+    1355.0
+   ],
+   "mau": [
+    1.0,
+    0.64,
+    0.33
+   ],
+   "cd": 9.92,
+   "bk": 8.0,
+   "bong": false,
+   "tan": 0.5,
+   "nhan": "DVKLua",
+   "k": {
+    "source_radius": 8.0
+   }
+  },
+  {
+   "ten": "Den_Lua_ng_0",
+   "vt": [
+    1200.0,
+    2040.0,
+    1375.0
+   ],
+   "mau": [
+    1.0,
+    0.64,
+    0.33
+   ],
+   "cd": 12.4,
+   "bk": 10.0,
+   "bong": false,
+   "tan": 0.5,
+   "nhan": "DVKLua",
+   "k": {
+    "source_radius": 8.0
+   }
+  },
+  {
+   "ten": "Den_Lua_thu_0",
+   "vt": [
+    2200.0,
+    1500.0,
+    1355.0
+   ],
+   "mau": [
+    1.0,
+    0.64,
+    0.33
+   ],
+   "cd": 11.16,
+   "bk": 10.0,
+   "bong": false,
+   "tan": 0.5,
+   "nhan": "DVKLua",
+   "k": {
+    "source_radius": 8.0
+   }
+  },
+  {
+   "ten": "Den_Lua_hau_0",
+   "vt": [
+    580.0,
+    -1700.0,
+    1825.0
+   ],
+   "mau": [
+    1.0,
+    0.64,
+    0.33
+   ],
+   "cd": 7.4399999999999995,
+   "bk": 7.0,
+   "bong": false,
+   "tan": 0.5,
+   "nhan": "DVKLua",
+   "k": {
+    "source_radius": 8.0
+   }
+  },
+  {
+   "ten": "Den_Lua_vua_0",
+   "vt": [
+    1200.0,
+    -2080.0,
+    1815.0
+   ],
+   "mau": [
+    1.0,
+    0.64,
+    0.33
+   ],
+   "cd": 13.64,
+   "bk": 10.0,
+   "bong": false,
+   "tan": 0.5,
+   "nhan": "DVKLua",
+   "k": {
+    "source_radius": 8.0
+   }
+  },
+  {
+   "ten": "Den_Lua_canh_0",
+   "vt": [
+    2200.0,
+    -1500.0,
+    1825.0
+   ],
+   "mau": [
+    1.0,
+    0.64,
+    0.33
+   ],
+   "cd": 7.4399999999999995,
+   "bk": 9.0,
+   "bong": false,
+   "tan": 0.5,
+   "nhan": "DVKLua",
+   "k": {
+    "source_radius": 8.0
+   }
+  },
+  {
+   "ten": "Den_Lua_tam_0",
+   "vt": [
+    560.0,
+    1700.0,
+    1825.0
+   ],
+   "mau": [
+    1.0,
+    0.64,
+    0.33
+   ],
+   "cd": 7.4399999999999995,
+   "bk": 7.0,
+   "bong": false,
+   "tan": 0.5,
+   "nhan": "DVKLua",
+   "k": {
+    "source_radius": 8.0
+   }
+  },
+  {
+   "ten": "Den_Lua_hh_0",
+   "vt": [
+    1200.0,
+    2060.0,
+    1825.0
+   ],
+   "mau": [
+    1.0,
+    0.64,
+    0.33
+   ],
+   "cd": 9.92,
+   "bk": 9.0,
+   "bong": false,
+   "tan": 0.5,
+   "nhan": "DVKLua",
+   "k": {
+    "source_radius": 8.0
+   }
+  },
+  {
+   "ten": "Den_Lua_con_0",
+   "vt": [
+    2540.0,
+    1500.0,
+    1825.0
+   ],
+   "mau": [
+    1.0,
+    0.64,
+    0.33
+   ],
+   "cd": 8.68,
+   "bk": 9.0,
+   "bong": false,
+   "tan": 0.5,
+   "nhan": "DVKLua",
+   "k": {
+    "source_radius": 8.0
+   }
+  },
+  {
+   "ten": "Den_Lua_giap_0",
+   "vt": [
+    1560.0,
+    -1460.0,
+    2315.0
+   ],
+   "mau": [
+    1.0,
+    0.64,
+    0.33
+   ],
+   "cd": 9.92,
+   "bk": 9.0,
+   "bong": false,
+   "tan": 0.5,
+   "nhan": "DVKLua",
+   "k": {
+    "source_radius": 8.0
+   }
+  },
+  {
+   "ten": "Den_Lua_bau_0",
+   "vt": [
+    2300.0,
+    1500.0,
+    2315.0
+   ],
+   "mau": [
+    1.0,
+    0.64,
+    0.33
+   ],
+   "cd": 11.16,
+   "bk": 11.0,
+   "bong": false,
+   "tan": 0.5,
+   "nhan": "DVKLua",
+   "k": {
+    "source_radius": 8.0
+   }
+  },
+  {
+   "ten": "Den_Lua_sum_0",
+   "vt": [
+    600.0,
+    0.0,
+    2795.0
+   ],
+   "mau": [
+    1.0,
+    0.64,
+    0.33
+   ],
+   "cd": 9.92,
+   "bk": 9.0,
+   "bong": false,
+   "tan": 0.5,
+   "nhan": "DVKLua",
+   "k": {
+    "source_radius": 8.0
+   }
+  },
+  {
+   "ten": "Den_Lua_chi_0",
+   "vt": [
+    1900.0,
+    -620.0,
+    2795.0
+   ],
+   "mau": [
+    1.0,
+    0.64,
+    0.33
+   ],
+   "cd": 11.16,
+   "bk": 10.0,
+   "bong": false,
+   "tan": 0.5,
+   "nhan": "DVKLua",
+   "k": {
+    "source_radius": 8.0
+   }
+  },
+  {
+   "ten": "Den_Lua_cung_0",
+   "vt": [
+    700.0,
+    550.0,
+    3265.0
+   ],
+   "mau": [
+    1.0,
+    0.64,
+    0.33
+   ],
+   "cd": 7.4399999999999995,
+   "bk": 9.0,
+   "bong": false,
+   "tan": 0.5,
+   "nhan": "DVKLua",
+   "k": {
+    "source_radius": 8.0
+   }
+  }
+ ],
+ "ppv": {
+  "vt": [
+   1300.0,
+   0.0,
+   2395.0
+  ],
+  "nua": [
+   13.6,
+   21.6,
+   12.0
+  ]
+ }
+}

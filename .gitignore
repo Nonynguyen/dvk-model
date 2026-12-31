@@ -9,3 +9,5 @@ Thumbs.db
 # Painter: anh kenh va anh xuat thu, sinh lai duoc
 chung/painter/kenh/
 chung/painter/xuat_thu*/
+# Tep Painter cua lau dai: 22 tep, ~2,7 GB, chi giu o may; dung lai bang script/d13_spp.py va d14_spp.py
+moi-truong/painter/LauDai_*.spp

@@ -1,0 +1,22 @@
+{
+ "SM_LauDai_CanhCua_Do": {
+  "tam_giac": 1420,
+  "giu": 0,
+  "dien_tich": 21.37,
+  "mat_do_nhin": 256.4,
+  "mat_do_khuat": 132.3,
+  "dt_nhin": 10.24,
+  "manh": 38,
+  "ucx": 1
+ },
+ "SM_LauDai_CanhCua_Treo": {
+  "tam_giac": 1420,
+  "giu": 0,
+  "dien_tich": 21.63,
+  "mat_do_nhin": 260.3,
+  "mat_do_khuat": 115.5,
+  "dt_nhin": 17.99,
+  "manh": 38,
+  "ucx": 1
+ }
+}

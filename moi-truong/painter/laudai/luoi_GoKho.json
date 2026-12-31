@@ -1,0 +1,22 @@
+{
+ "SM_LauDai_BonTam": {
+  "tam_giac": 4456,
+  "giu": 0,
+  "dien_tich": 13.46,
+  "mat_do_nhin": 301.6,
+  "mat_do_khuat": 125.8,
+  "dt_nhin": 8.46,
+  "manh": 44,
+  "ucx": 1
+ },
+ "SM_LauDai_KeThung": {
+  "tam_giac": 5854,
+  "giu": 0,
+  "dien_tich": 18.21,
+  "mat_do_nhin": 323.0,
+  "mat_do_khuat": 123.5,
+  "dt_nhin": 17.01,
+  "manh": 53,
+  "ucx": 2
+ }
+}

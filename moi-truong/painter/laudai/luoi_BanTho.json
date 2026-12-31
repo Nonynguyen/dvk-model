@@ -1,0 +1,32 @@
+{
+ "SM_LauDai_BanTho": {
+  "tam_giac": 5288,
+  "giu": 0,
+  "dien_tich": 24.74,
+  "mat_do_nhin": 451.6,
+  "mat_do_khuat": 159.3,
+  "dt_nhin": 7.95,
+  "manh": 50,
+  "ucx": 1
+ },
+ "SM_LauDai_VongNen": {
+  "tam_giac": 8184,
+  "giu": 0,
+  "dien_tich": 1.5,
+  "mat_do_nhin": 467.3,
+  "mat_do_khuat": 183.4,
+  "dt_nhin": 1.31,
+  "manh": 115,
+  "ucx": 0
+ },
+ "SM_LauDai_VongNenRoi": {
+  "tam_giac": 2628,
+  "giu": 0,
+  "dien_tich": 1.17,
+  "mat_do_nhin": 472.4,
+  "mat_do_khuat": 199.7,
+  "dt_nhin": 1.01,
+  "manh": 37,
+  "ucx": 0
+ }
+}
